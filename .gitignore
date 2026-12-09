@@ -1,0 +1,19 @@
+# Data (downloaded with scripts/download_data.py; not ours to redistribute)
+data/*.csv
+
+# Notebook outputs and caches (rebuilt by running the notebook)
+outputs/
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
