@@ -66,12 +66,12 @@
   }
 
   // ---------- tabs ----------
-  function openTab(name) {
+  function openTab(name, updateUrl = true) {
     state.tab = name;
     document.querySelectorAll(".tw-sec").forEach((s) => { s.hidden = s.id !== name; });
     document.querySelectorAll(".tw-tab").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.tab === name)));
-    writeHash();
     render();
+    if (updateUrl) writeHash();
   }
 
   // ---------- historical ----------
@@ -341,9 +341,9 @@
     $("h-tourney").addEventListener("change", (e) => {
       state.h_t = e.target.value;
       if (state.h_pl && !filteredMatches(state.h_t, state.h_pl).length) state.h_pl = "";
-      state.h_m = ""; writeHash(); renderHistorical();
+      state.h_m = ""; renderHistorical(); writeHash();
     });
-    $("h-player").addEventListener("change", (e) => { state.h_pl = e.target.value; state.h_m = ""; writeHash(); renderHistorical(); });
+    $("h-player").addEventListener("change", (e) => { state.h_pl = e.target.value; state.h_m = ""; renderHistorical(); writeHash(); });
     $("h-match").addEventListener("change", (e) => { state.h_m = e.target.value; writeHash(); renderHistorical(); });
     $("f-a").addEventListener("change", (e) => { state.f_a = e.target.value; writeHash(); renderFuture(); });
     $("f-b").addEventListener("change", (e) => { state.f_b = e.target.value; writeHash(); renderFuture(); });
@@ -371,7 +371,7 @@
     setText("ov-through", data.model.data_through);
     buildClutch();
     wire();
-    openTab(state.tab);
+    openTab(state.tab, location.hash.length > 1);   // a plain visit keeps a clean address
   }
 
   init();
