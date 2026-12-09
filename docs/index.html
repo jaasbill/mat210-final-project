@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tennis win probability and clutch</title>
+  <meta name="description" content="A Markov chain model of men's tennis: point-by-point win probability for Grand Slam matches, predictions for any matchup, and clutch performance.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="tw">
+  <header>
+    <h1 class="tw-title">Tennis win probability and clutch</h1>
+    <p class="tw-lede">A serve-and-return model (Barnett &amp; Clarke, with short histories shrunk toward a ranking-based prior) replays <b id="ov-matches">—</b> men's Grand Slam matches point by point and predicts any future match, using tour results through <span id="ov-through">—</span>.</p>
+    <nav class="tw-tabs" role="tablist" aria-label="Sections">
+      <button class="tw-tab" role="tab" data-tab="historical" aria-selected="true">Historical match</button>
+      <button class="tw-tab" role="tab" data-tab="future" aria-selected="false">Future match</button>
+      <button class="tw-tab" role="tab" data-tab="clutch" aria-selected="false">Clutch</button>
+    </nav>
+  </header>
+
+  <p class="tw-loading" id="loading">Loading data…</p>
+
+  <!-- HISTORICAL -->
+  <section id="historical" class="tw-sec" hidden>
+    <div class="tw-controls">
+      <label>Tournament<select id="h-tourney"></select></label>
+      <label>Player<select id="h-player"></select></label>
+      <label>Match<select id="h-match"></select></label>
+    </div>
+    <div class="tw-card">
+      <p class="tw-matchline"><b id="h-winner">—</b> beat <span id="h-loser">—</span> <span id="h-sets">—</span></p>
+      <p class="tw-muted"><span id="h-round">—</span>, <span id="h-tlabel">—</span> · <span id="h-points">—</span> points</p>
+    </div>
+    <div class="tw-kpis">
+      <div class="tw-kpi"><div class="tw-kpi-label">Winner's chance before the match</div><div class="tw-kpi-value"><span id="h-pre">—</span>%</div></div>
+      <div class="tw-kpi"><div class="tw-kpi-label">Winner's lowest chance during the match</div><div class="tw-kpi-value"><span id="h-low">—</span>%</div></div>
+      <div class="tw-kpi"><div class="tw-kpi-label">Biggest single point</div><div class="tw-kpi-value"><span id="h-max">—</span> pp</div></div>
+      <div class="tw-kpi"><div class="tw-kpi-label">Points worth 10+ pp</div><div class="tw-kpi-value" id="h-imp">—</div></div>
+    </div>
+    <div class="tw-card">
+      <h2 class="tw-h2">Win probability, point by point</h2>
+      <div class="tw-legend"><span><i class="tw-swatch"></i><span id="h-p1">Player 1</span>'s chance of winning the match</span><span><i class="tw-swatch tw-swatch-2"></i>Bars below: how much each point mattered (10+ pp highlighted)</span></div>
+      <div class="tw-chart" id="h-chart" role="img" aria-label="Win probability after each point, with set breaks and point importance below"></div>
+    </div>
+    <div class="tw-card">
+      <h2 class="tw-h2">The ten biggest points</h2>
+      <p class="tw-small">Importance is how far the match win probability would swing between winning and losing the point. The score is before the point, listed as <span id="h-p1b">player 1</span> first.</p>
+      <div class="tw-tablewrap">
+        <table class="tw-table">
+          <thead><tr><th class="tw-num">Point</th><th>Set</th><th>Games</th><th>Score</th><th>Server</th><th>Won by</th><th class="tw-num">Importance (pp)</th><th class="tw-num">Win prob. after, player 1 (%)</th></tr></thead>
+          <tbody id="h-top"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUTURE -->
+  <section id="future" class="tw-sec" hidden>
+    <div class="tw-controls tw-vs">
+      <label>Player A<select id="f-a"></select></label>
+      <button class="tw-swap" type="button" id="f-swap" aria-label="Swap players">⇄</button>
+      <label>Player B<select id="f-b"></select></label>
+    </div>
+    <div class="tw-card">
+      <h2 class="tw-h2">Chance of winning</h2>
+      <div class="tw-split">
+        <div class="tw-splitrow"><span class="tw-small">Best of 3</span><div class="tw-bar" id="f-bar3"></div></div>
+        <div class="tw-splitrow"><span class="tw-small">Best of 5</span><div class="tw-bar" id="f-bar5"></div></div>
+      </div>
+      <p class="tw-warn" id="f-warn" hidden>Limited recent data for <b id="f-warnnames">—</b>: this prediction leans heavily on ranking rather than serve and return results.</p>
+    </div>
+    <div class="tw-card">
+      <div class="tw-tablewrap">
+        <table class="tw-table">
+          <thead><tr><th></th><th class="tw-num" id="f-nameA">—</th><th class="tw-num" id="f-nameB">—</th></tr></thead>
+          <tbody id="f-table"></tbody>
+        </table>
+      </div>
+      <p class="tw-small">Ratings use tour results through <span id="f-through">—</span>. Serve and return strengths are pulled toward what a player of that ranking typically achieves, more strongly the fewer recent points a player has.</p>
+    </div>
+  </section>
+
+  <!-- CLUTCH -->
+  <section id="clutch" class="tw-sec" hidden>
+    <div class="tw-card">
+      <p>Clutch here means winning high-leverage points more often than the model expects, compared with the same player's points overall. Across <b id="c-players">—</b> players with at least 100 important points, the estimated true spread in clutch is <b id="c-tau">—</b> percentage points: real, but small, so much of the raw leaderboard is still luck.</p>
+      <p><b id="c-pos">—</b> players are at least 90% likely to be genuinely better on big points, and <b id="c-neg">—</b> genuinely worse. Clutch is not simply "the model underrates him": its correlation with how much a player beats expectation on all points is <b id="c-corr">—</b>.</p>
+    </div>
+    <div class="tw-controls">
+      <label>Look up a player<select id="c-sel"></select></label>
+    </div>
+    <div class="tw-kpis">
+      <div class="tw-kpi"><div class="tw-kpi-label">Clutch score (shrunk, pp)</div><div class="tw-kpi-value" id="c-shrunk">—</div></div>
+      <div class="tw-kpi"><div class="tw-kpi-label">Chance clutch is real (above 0)</div><div class="tw-kpi-value"><span id="c-ppos">—</span>%</div></div>
+      <div class="tw-kpi"><div class="tw-kpi-label">Raw clutch, 95% interval (pp)</div><div class="tw-kpi-value"><span id="c-lo">—</span> to <span id="c-hi">—</span></div></div>
+      <div class="tw-kpi"><div class="tw-kpi-label">Rank of <span id="c-players2">—</span></div><div class="tw-kpi-value" id="c-rank">—</div></div>
+    </div>
+    <div class="tw-card">
+      <h2 class="tw-h2">Clutch leaderboard</h2>
+      <p class="tw-small">Ranked by the shrunk score: each player's raw clutch pulled toward zero by how noisy it is. The bar shows the raw 95% interval; the dot is the raw estimate and the tick is the shrunk score.</p>
+      <label class="tw-check"><input type="checkbox" id="c-all"> Show all players (default: top 10 and bottom 10)</label>
+      <div class="tw-tablewrap">
+        <table class="tw-table">
+          <thead><tr><th class="tw-num">Rank</th><th>Player</th><th class="tw-num">Matches</th><th class="tw-num">Important points</th><th class="tw-num">Clutch, shrunk (pp)</th><th class="tw-num">Chance real (%)</th><th>Raw clutch, 95% interval</th></tr></thead>
+          <tbody id="c-table"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <details class="tw-notes">
+    <summary>How the numbers are made</summary>
+    <p><b>Pre-match model.</b> Each player's serve strength (share of serve points won) and return strength come from recency-weighted tour results (Barnett &amp; Clarke, 2005), with a one-year half-life. Players with short histories are pulled toward what a player of their ranking typically achieves. The two service probabilities run through an exact Markov chain model of tennis scoring to give the match win probability.</p>
+    <p><b>Live model.</b> During a replayed match, each player's chance of winning a point on serve stays fixed at its pre-match value, and the win probability is recomputed from the exact score after every point. Updating serve strength during the match was tested and did not improve predictions.</p>
+    <p><b>Importance</b> is the difference between player 1's win probability if he wins the point and if he loses it, in percentage points (pp).</p>
+    <p><b>Clutch</b> compares how often a player beats the model's expectation on points weighted by their importance with how often he does so on all his points. The shrunk score and the chance it is real (above 0) come from an empirical Bayes model of how much clutch truly varies between players.</p>
+  </details>
+
+  <footer class="tw-footer">
+    <p>Final project, [course name], Davidson College, 2026 · [names] · <a href="https://github.com/[your-username]/[repo-name]">Code on GitHub</a></p>
+    <p>Data: Jeff Sackmann, <a href="https://github.com/JeffSackmann/tennis_atp">tennis_atp</a> and <a href="https://github.com/JeffSackmann/tennis_slam_pointbypoint">tennis_slam_pointbypoint</a>, licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. The data files on this site are derived from them and shared under the same license.</p>
+  </footer>
+</main>
+
+<script src="vendor/d3.min.js"></script>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

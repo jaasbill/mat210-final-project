@@ -36,7 +36,16 @@ scripts/download_data.py                  downloads the data into data/
 data/                                     the CSV files go here (not committed)
 outputs/                                  created by the notebook: caches, tables, dashboard files
 dashboard/engine.js                       JavaScript port of the engine used by the dashboard
+docs/                                     the website (GitHub Pages): index.html, app.js, engine.js, data/
 ```
+
+## Website
+
+The `docs/` folder is a standalone website with three tabs: point-by-point win probability for any replayed Grand Slam match, a prediction for any two players, and the clutch leaderboard. It needs no server code, so GitHub Pages can host it: **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `/docs` → Save**. After a minute it is live at `https://<your-username>.github.io/<repo-name>/`.
+
+To preview it on your computer, run `python -m http.server --directory docs` and open http://localhost:8000. Opening `index.html` directly won't load the data, because browsers block that for local files.
+
+To update it after rerunning the notebook, run `python scripts/update_site.py`. It copies the notebook's exports from `outputs/` into `docs/data/` and splits the point-by-point file by tournament.
 
 ## Running it
 

@@ -1,0 +1,1159 @@
+match_id,tournament,player1,player2,prematch_wp,winner,points,sets_p1,sets_p2
+2019-usopen-1101,2019-usopen,Novak Djokovic,Roberto Carballes Baena,0.9611,1,164,3,0
+2019-usopen-1102,2019-usopen,Sam Querrey,Juan Ignacio Londero,0.5688,0,234,1,3
+2019-usopen-1103,2019-usopen,Denis Kudla,Janko Tipsarevic,0.6017,1,233,3,1
+2019-usopen-1104,2019-usopen,Steve Darcis,Dusan Lajovic,0.24,0,167,0,3
+2019-usopen-1105,2019-usopen,Stan Wawrinka,Jannik Sinner,0.7731,1,270,3,1
+2019-usopen-1106,2019-usopen,Hubert Hurkacz,Jeremy Chardy,0.5671,0,313,2,3
+2019-usopen-1107,2019-usopen,Laslo Djere,Miomir Kecmanovic,0.4813,0,188,0,3
+2019-usopen-1109,2019-usopen,Fabio Fognini,Reilly Opelka,0.6156,0,235,1,3
+2019-usopen-1110,2019-usopen,Dominik Koepfer,Jaume Munar,0.4129,1,326,3,1
+2019-usopen-1111,2019-usopen,Tomas Berdych,Jenson Brooksby,0.7887,0,209,1,3
+2019-usopen-1112,2019-usopen,Marton Fucsovics,Nikoloz Basilashvili,0.4725,0,293,2,3
+2019-usopen-1113,2019-usopen,Taylor Fritz,Feliciano Lopez,0.5986,0,219,1,3
+2019-usopen-1114,2019-usopen,Yoshihito Nishioka,Marcos Giron,0.656,1,238,3,1
+2019-usopen-1116,2019-usopen,Prajnesh Gunneswaran,Daniil Medvedev,0.0924,0,136,0,3
+2019-usopen-1117,2019-usopen,Roger Federer,Sumit Nagal,0.9781,1,239,3,1
+2019-usopen-1118,2019-usopen,Elliot Benchetrit,Damir Dzumhur,0.3884,0,207,1,3
+2019-usopen-1119,2019-usopen,Adrian Mannarino,Daniel Evans,0.4141,0,247,1,3
+2019-usopen-1120,2019-usopen,Philipp Kohlschreiber,Lucas Pouille,0.4878,0,250,1,3
+2019-usopen-1121,2019-usopen,Guido Pella,Pablo Carreno Busta,0.668,0,263,1,3
+2019-usopen-1122,2019-usopen,Ricardas Berankis,Jiri Vesely,0.5162,1,358,3,2
+2019-usopen-1123,2019-usopen,Gregoire Barrere,Cameron Norrie,0.3799,1,372,3,2
+2019-usopen-1124,2019-usopen,Corentin Moutet,David Goffin,0.1824,0,220,1,3
+2019-usopen-1125,2019-usopen,Borna Coric,Evgeny Donskoy,0.8541,1,167,3,0
+2019-usopen-1126,2019-usopen,Andreas Seppi,Grigor Dimitrov,0.4567,0,244,1,3
+2019-usopen-1127,2019-usopen,Jack Sock,Pablo Cuevas,0.2241,0,200,0,3
+2019-usopen-1128,2019-usopen,Nicolas Jarry,Kamil Majchrzak,0.5561,0,357,2,3
+2019-usopen-1129,2019-usopen,Cristian Garin,Christopher Eubanks,0.7399,1,327,3,2
+2019-usopen-1130,2019-usopen,Pierre Hugues Herbert,Alex De Minaur,0.3873,0,275,1,3
+2019-usopen-1131,2019-usopen,Thiago Monteiro,Bradley Klahn,0.5908,0,158,0,3
+2019-usopen-1133,2019-usopen,Stefanos Tsitsipas,Andrey Rublev,0.7045,0,344,1,3
+2019-usopen-1134,2019-usopen,Bjorn Fratangelo,Gilles Simon,0.2618,0,351,1,3
+2019-usopen-1135,2019-usopen,Antoine Hoang,Leonardo Mayer,0.3917,1,290,3,2
+2019-usopen-1136,2019-usopen,Steve Johnson,Nick Kyrgios,0.3907,0,184,0,3
+2019-usopen-1137,2019-usopen,Matteo Berrettini,Richard Gasquet,0.621,1,227,3,1
+2019-usopen-1138,2019-usopen,Joao Sousa,Jordan Thompson,0.4852,0,186,0,3
+2019-usopen-1139,2019-usopen,Alexei Popyrin,Federico Delbonis,0.4075,1,200,3,0
+2019-usopen-1140,2019-usopen,Mikhail Kukushkin,Roberto Bautista Agut,0.1866,1,271,3,2
+2019-usopen-1141,2019-usopen,Gael Monfils,Albert Ramos,0.7149,1,199,3,0
+2019-usopen-1142,2019-usopen,Ugo Humbert,Marius Copil,0.5853,0,336,2,3
+2019-usopen-1143,2019-usopen,Henri Laaksonen,Marco Cecchinato,0.4957,1,383,3,2
+2019-usopen-1144,2019-usopen,Denis Shapovalov,Felix Auger Aliassime,0.4142,1,146,3,0
+2019-usopen-1145,2019-usopen,Kyle Edmund,Pablo Andujar,0.6456,0,343,2,3
+2019-usopen-1146,2019-usopen,Lorenzo Sonego,Marcel Granollers,0.5362,1,174,3,0
+2019-usopen-1147,2019-usopen,Alexander Bublik,Santiago Giraldo,0.6481,1,296,3,2
+2019-usopen-1148,2019-usopen,Thomas Fabbiano,Dominic Thiem,0.1148,1,211,3,1
+2019-usopen-1149,2019-usopen,Alexander Zverev,Radu Albot,0.7975,1,274,3,2
+2019-usopen-1151,2019-usopen,Jozef Kovalik,Aljaz Bedene,0.2888,0,198,0,3
+2019-usopen-1152,2019-usopen,Brayden Schnur,Benoit Paire,0.302,0,167,0,3
+2019-usopen-1153,2019-usopen,Diego Schwartzman,Robin Haase,0.7912,1,179,3,0
+2019-usopen-1154,2019-usopen,Lloyd Harris,Egor Gerasimov,0.4654,0,254,0,3
+2019-usopen-1155,2019-usopen,Jo-Wilfried Tsonga,Tennys Sandgren,0.583,0,326,2,3
+2019-usopen-1156,2019-usopen,Vasek Pospisil,Karen Khachanov,0.109,1,320,3,2
+2019-usopen-1157,2019-usopen,John Isner,Guillermo Garcia Lopez,0.8401,1,175,3,0
+2019-usopen-1158,2019-usopen,Jan Lennard Struff,Casper Ruud,0.5765,1,191,3,0
+2019-usopen-1159,2019-usopen,Filip Krajinovic,Cedrik Marcel Stebe,0.792,0,247,1,3
+2019-usopen-1160,2019-usopen,Martin Klizan,Marin Cilic,0.2078,0,184,0,3
+2019-usopen-1162,2019-usopen,Hyeon Chung,Ernesto Escobedo,0.6489,1,311,3,2
+2019-usopen-1163,2019-usopen,Thanasi Kokkinakis,Ilya Ivashka,0.4151,1,275,3,1
+2019-usopen-1164,2019-usopen,John Millman,Rafael Nadal,0.0463,0,164,0,3
+2019-usopen-1201,2019-usopen,Novak Djokovic,Juan Ignacio Londero,0.9396,1,185,3,0
+2019-usopen-1202,2019-usopen,Denis Kudla,Dusan Lajovic,0.3027,1,250,3,1
+2019-usopen-1203,2019-usopen,Stan Wawrinka,Jeremy Chardy,0.6448,1,243,3,1
+2019-usopen-1204,2019-usopen,Miomir Kecmanovic,Paolo Lorenzi,0.72,0,398,2,3
+2019-usopen-1205,2019-usopen,Reilly Opelka,Dominik Koepfer,0.6779,0,224,0,3
+2019-usopen-1206,2019-usopen,Jenson Brooksby,Nikoloz Basilashvili,0.1637,0,279,1,3
+2019-usopen-1207,2019-usopen,Feliciano Lopez,Yoshihito Nishioka,0.4889,1,273,3,1
+2019-usopen-1208,2019-usopen,Hugo Dellien,Daniil Medvedev,0.1469,0,257,1,3
+2019-usopen-1209,2019-usopen,Roger Federer,Damir Dzumhur,0.9629,1,236,3,1
+2019-usopen-1210,2019-usopen,Daniel Evans,Lucas Pouille,0.5329,1,278,3,1
+2019-usopen-1211,2019-usopen,Pablo Carreno Busta,Ricardas Berankis,0.5837,1,248,3,1
+2019-usopen-1212,2019-usopen,Gregoire Barrere,David Goffin,0.1675,0,136,0,3
+2019-usopen-1214,2019-usopen,Pablo Cuevas,Kamil Majchrzak,0.6836,0,285,2,3
+2019-usopen-1215,2019-usopen,Cristian Garin,Alex De Minaur,0.4792,0,206,0,3
+2019-usopen-1216,2019-usopen,Bradley Klahn,Kei Nishikori,0.1142,0,232,1,3
+2019-usopen-1218,2019-usopen,Antoine Hoang,Nick Kyrgios,0.326,0,177,0,3
+2019-usopen-1219,2019-usopen,Matteo Berrettini,Jordan Thompson,0.6784,1,248,3,1
+2019-usopen-1220,2019-usopen,Alexei Popyrin,Mikhail Kukushkin,0.4158,1,230,3,1
+2019-usopen-1221,2019-usopen,Gael Monfils,Marius Copil,0.7965,1,141,3,0
+2019-usopen-1222,2019-usopen,Henri Laaksonen,Denis Shapovalov,0.358,0,186,0,3
+2019-usopen-1223,2019-usopen,Pablo Andujar,Lorenzo Sonego,0.4301,1,150,3,0
+2019-usopen-1224,2019-usopen,Alexander Bublik,Thomas Fabbiano,0.5062,1,357,3,2
+2019-usopen-1225,2019-usopen,Alexander Zverev,Frances Tiafoe,0.8215,1,280,3,2
+2019-usopen-1226,2019-usopen,Aljaz Bedene,Benoit Paire,0.3448,1,385,3,2
+2019-usopen-1227,2019-usopen,Diego Schwartzman,Egor Gerasimov,0.789,1,155,3,0
+2019-usopen-1228,2019-usopen,Tennys Sandgren,Vasek Pospisil,0.6979,1,238,3,1
+2019-usopen-1229,2019-usopen,John Isner,Jan Lennard Struff,0.6202,1,204,3,0
+2019-usopen-1230,2019-usopen,Cedrik Marcel Stebe,Marin Cilic,0.1055,0,245,1,3
+2019-usopen-1231,2019-usopen,Fernando Verdasco,Hyeon Chung,0.6722,0,292,2,3
+2019-usopen-1301,2019-usopen,Novak Djokovic,Denis Kudla,0.9812,1,183,3,0
+2019-usopen-1302,2019-usopen,Stan Wawrinka,Paolo Lorenzi,0.7904,1,247,3,0
+2019-usopen-1303,2019-usopen,Dominik Koepfer,Nikoloz Basilashvili,0.3251,1,246,3,1
+2019-usopen-1304,2019-usopen,Feliciano Lopez,Daniil Medvedev,0.1728,0,294,1,3
+2019-usopen-1305,2019-usopen,Roger Federer,Daniel Evans,0.9053,1,128,3,0
+2019-usopen-1306,2019-usopen,Pablo Carreno Busta,David Goffin,0.2597,0,261,0,3
+2019-usopen-1307,2019-usopen,Grigor Dimitrov,Kamil Majchrzak,0.5766,1,206,3,0
+2019-usopen-1308,2019-usopen,Alex De Minaur,Kei Nishikori,0.303,1,234,3,1
+2019-usopen-1309,2019-usopen,Andrey Rublev,Nick Kyrgios,0.4996,1,204,3,0
+2019-usopen-1310,2019-usopen,Matteo Berrettini,Alexei Popyrin,0.7797,1,321,3,1
+2019-usopen-1311,2019-usopen,Gael Monfils,Denis Shapovalov,0.6592,1,357,3,2
+2019-usopen-1312,2019-usopen,Pablo Andujar,Alexander Bublik,0.5408,1,183,3,0
+2019-usopen-1313,2019-usopen,Alexander Zverev,Aljaz Bedene,0.862,1,303,3,1
+2019-usopen-1314,2019-usopen,Diego Schwartzman,Tennys Sandgren,0.7093,1,168,3,0
+2019-usopen-1315,2019-usopen,John Isner,Marin Cilic,0.4993,0,289,1,3
+2019-usopen-1316,2019-usopen,Hyeon Chung,Rafael Nadal,0.0247,0,151,0,3
+2019-usopen-1402,2019-usopen,Dominik Koepfer,Daniil Medvedev,0.1116,0,233,1,3
+2019-usopen-1403,2019-usopen,Roger Federer,David Goffin,0.808,1,122,3,0
+2019-usopen-1404,2019-usopen,Grigor Dimitrov,Alex De Minaur,0.4038,1,191,3,0
+2019-usopen-1405,2019-usopen,Andrey Rublev,Matteo Berrettini,0.3709,0,197,0,3
+2019-usopen-1406,2019-usopen,Gael Monfils,Pablo Andujar,0.759,1,130,3,0
+2019-usopen-1407,2019-usopen,Alexander Zverev,Diego Schwartzman,0.6707,0,258,1,3
+2019-usopen-1408,2019-usopen,Marin Cilic,Rafael Nadal,0.1211,0,196,1,3
+2019-usopen-1501,2019-usopen,Stan Wawrinka,Daniil Medvedev,0.2908,0,240,1,3
+2019-usopen-1502,2019-usopen,Roger Federer,Grigor Dimitrov,0.9291,0,275,2,3
+2019-usopen-1503,2019-usopen,Matteo Berrettini,Gael Monfils,0.4668,1,324,3,2
+2019-usopen-1504,2019-usopen,Diego Schwartzman,Rafael Nadal,0.0881,0,184,0,3
+2019-usopen-1601,2019-usopen,Daniil Medvedev,Grigor Dimitrov,0.8112,1,214,3,0
+2019-usopen-1602,2019-usopen,Matteo Berrettini,Rafael Nadal,0.1039,0,193,0,3
+2019-usopen-1701,2019-usopen,Daniil Medvedev,Rafael Nadal,0.1837,0,341,2,3
+2019-wimbledon-1101,2019-wimbledon,Novak Djokovic,Philipp Kohlschreiber,0.944,1,176,3,0
+2019-wimbledon-1102,2019-wimbledon,Denis Kudla,Malek Jaziri,0.5304,1,166,3,0
+2019-wimbledon-1103,2019-wimbledon,Ernests Gulbis,Leonardo Mayer,0.3605,0,198,0,3
+2019-wimbledon-1104,2019-wimbledon,Hubert Hurkacz,Dusan Lajovic,0.4524,1,267,3,1
+2019-wimbledon-1105,2019-wimbledon,Felix Auger Aliassime,Vasek Pospisil,0.8202,1,236,3,1
+2019-wimbledon-1106,2019-wimbledon,Grigor Dimitrov,Corentin Moutet,0.6678,0,294,2,3
+2019-wimbledon-1107,2019-wimbledon,Lorenzo Sonego,Marcel Granollers,0.6335,0,217,0,3
+2019-wimbledon-1109,2019-wimbledon,Daniil Medvedev,Paolo Lorenzi,0.8529,1,204,3,0
+2019-wimbledon-1110,2019-wimbledon,Pablo Carreno Busta,Alexei Popyrin,0.6536,0,196,0,3
+2019-wimbledon-1111,2019-wimbledon,Jeremy Chardy,Martin Klizan,0.4762,1,219,3,1
+2019-wimbledon-1112,2019-wimbledon,Bradley Klahn,David Goffin,0.1922,0,170,0,3
+2019-wimbledon-1113,2019-wimbledon,Kyle Edmund,Jaume Munar,0.6382,1,199,3,0
+2019-wimbledon-1114,2019-wimbledon,Kamil Majchrzak,Fernando Verdasco,0.2811,0,170,0,3
+2019-wimbledon-1115,2019-wimbledon,Andrea Arnaboldi,Ivo Karlovic,0.3026,0,172,0,3
+2019-wimbledon-1116,2019-wimbledon,Thomas Fabbiano,Stefanos Tsitsipas,0.1397,1,316,3,2
+2019-wimbledon-1117,2019-wimbledon,Kevin Anderson,Pierre Hugues Herbert,0.7495,1,161,3,0
+2019-wimbledon-1118,2019-wimbledon,Janko Tipsarevic,Yoshihito Nishioka,0.2895,1,330,3,2
+2019-wimbledon-1119,2019-wimbledon,Andreas Seppi,Nicolas Jarry,0.4485,1,232,3,1
+2019-wimbledon-1120,2019-wimbledon,Marius Copil,Guido Pella,0.2498,0,260,1,3
+2019-wimbledon-1121,2019-wimbledon,Stan Wawrinka,Ruben Bemelmans,0.8036,1,156,3,0
+2019-wimbledon-1122,2019-wimbledon,Cedrik Marcel Stebe,Reilly Opelka,0.1459,0,180,0,3
+2019-wimbledon-1123,2019-wimbledon,Jozef Kovalik,Robin Haase,0.4103,0,135,0,3
+2019-wimbledon-1124,2019-wimbledon,Prajnesh Gunneswaran,Milos Raonic,0.1224,0,178,0,3
+2019-wimbledon-1125,2019-wimbledon,Karen Khachanov,Soon Woo Kwon,0.8545,1,291,3,1
+2019-wimbledon-1126,2019-wimbledon,Marcos Giron,Feliciano Lopez,0.3599,0,151,0,3
+2019-wimbledon-1127,2019-wimbledon,Steve Darcis,Mischa Zverev,0.4945,1,193,3,0
+2019-wimbledon-1128,2019-wimbledon,Peter Gojowczyk,Roberto Bautista Agut,0.1747,0,159,0,3
+2019-wimbledon-1129,2019-wimbledon,Benoit Paire,Juan Ignacio Londero,0.558,1,278,3,1
+2019-wimbledon-1130,2019-wimbledon,Roberto Carballes Baena,Miomir Kecmanovic,0.5397,0,203,1,3
+2019-wimbledon-1131,2019-wimbledon,Pablo Cuevas,Damir Dzumhur,0.7671,1,313,3,2
+2019-wimbledon-1132,2019-wimbledon,Jiri Vesely,Alexander Zverev,0.0964,1,231,3,1
+2019-wimbledon-1133,2019-wimbledon,Dominic Thiem,Sam Querrey,0.8084,0,246,1,3
+2019-wimbledon-1134,2019-wimbledon,Cristian Garin,Andrey Rublev,0.632,0,289,1,3
+2019-wimbledon-1135,2019-wimbledon,Hugo Dellien,John Millman,0.4227,0,164,0,3
+2019-wimbledon-1136,2019-wimbledon,Guido Andreozzi,Laslo Djere,0.2689,0,271,1,3
+2019-wimbledon-1137,2019-wimbledon,Gilles Simon,Salvatore Caruso,0.7834,1,217,3,0
+2019-wimbledon-1138,2019-wimbledon,Yasutaka Uchiyama,Tennys Sandgren,0.3938,0,199,1,3
+2019-wimbledon-1139,2019-wimbledon,Marton Fucsovics,Dennis Novak,0.635,1,238,3,1
+2019-wimbledon-1140,2019-wimbledon,Frances Tiafoe,Fabio Fognini,0.3052,0,314,2,3
+2019-wimbledon-1141,2019-wimbledon,Marin Cilic,Adrian Mannarino,0.7562,1,232,3,0
+2019-wimbledon-1143,2019-wimbledon,Federico Delbonis,Daniel Evans,0.4295,0,204,0,3
+2019-wimbledon-1145,2019-wimbledon,Denis Shapovalov,Ricardas Berankis,0.6869,0,203,0,3
+2019-wimbledon-1146,2019-wimbledon,Bernard Tomic,Jo-Wilfried Tsonga,0.3068,0,125,0,3
+2019-wimbledon-1147,2019-wimbledon,Nick Kyrgios,Jordan Thompson,0.4827,1,311,3,2
+2019-wimbledon-1148,2019-wimbledon,Yuichi Sugita,Rafael Nadal,0.0068,0,162,0,3
+2019-wimbledon-1149,2019-wimbledon,Kei Nishikori,Thiago Monteiro,0.8392,1,193,3,0
+2019-wimbledon-1150,2019-wimbledon,Denis Istomin,Cameron Norrie,0.3894,0,214,0,3
+2019-wimbledon-1151,2019-wimbledon,Steve Johnson,Albert Ramos,0.5808,1,172,3,0
+2019-wimbledon-1152,2019-wimbledon,Marco Cecchinato,Alex De Minaur,0.4015,0,200,0,3
+2019-wimbledon-1153,2019-wimbledon,Jan Lennard Struff,Radu Albot,0.5635,1,158,3,0
+2019-wimbledon-1154,2019-wimbledon,Taylor Fritz,Tomas Berdych,0.5677,1,171,3,0
+2019-wimbledon-1155,2019-wimbledon,Pablo Andujar,Mikhail Kukushkin,0.4617,0,179,0,3
+2019-wimbledon-1156,2019-wimbledon,Casper Ruud,John Isner,0.2793,0,183,0,3
+2019-wimbledon-1157,2019-wimbledon,Matteo Berrettini,Aljaz Bedene,0.776,1,263,3,1
+2019-wimbledon-1158,2019-wimbledon,Brayden Schnur,Marcos Baghdatis,0.4653,0,180,0,3
+2019-wimbledon-1159,2019-wimbledon,Dominik Koepfer,Filip Krajinovic,0.3113,1,257,3,1
+2019-wimbledon-1160,2019-wimbledon,Matthew Ebden,Diego Schwartzman,0.2293,0,221,1,3
+2019-wimbledon-1161,2019-wimbledon,Lucas Pouille,Richard Gasquet,0.4367,1,194,3,0
+2019-wimbledon-1162,2019-wimbledon,Alexander Bublik,Gregoire Barrere,0.5689,0,228,1,3
+2019-wimbledon-1163,2019-wimbledon,Jay Clarke,Noah Rubin,0.5462,1,259,3,1
+2019-wimbledon-1164,2019-wimbledon,Lloyd Harris,Roger Federer,0.0393,0,177,1,3
+2019-wimbledon-1201,2019-wimbledon,Novak Djokovic,Denis Kudla,0.9818,1,149,3,0
+2019-wimbledon-1202,2019-wimbledon,Leonardo Mayer,Hubert Hurkacz,0.5309,0,269,1,3
+2019-wimbledon-1203,2019-wimbledon,Felix Auger Aliassime,Corentin Moutet,0.742,1,262,3,1
+2019-wimbledon-1204,2019-wimbledon,Marcel Granollers,Ugo Humbert,0.4084,0,231,0,3
+2019-wimbledon-1205,2019-wimbledon,Daniil Medvedev,Alexei Popyrin,0.8275,1,242,3,1
+2019-wimbledon-1206,2019-wimbledon,Jeremy Chardy,David Goffin,0.2551,0,168,0,3
+2019-wimbledon-1207,2019-wimbledon,Kyle Edmund,Fernando Verdasco,0.4928,0,301,2,3
+2019-wimbledon-1208,2019-wimbledon,Ivo Karlovic,Thomas Fabbiano,0.5943,0,306,2,3
+2019-wimbledon-1209,2019-wimbledon,Kevin Anderson,Janko Tipsarevic,0.9169,1,249,3,1
+2019-wimbledon-1210,2019-wimbledon,Andreas Seppi,Guido Pella,0.2867,0,324,2,3
+2019-wimbledon-1211,2019-wimbledon,Stan Wawrinka,Reilly Opelka,0.6071,0,307,2,3
+2019-wimbledon-1212,2019-wimbledon,Robin Haase,Milos Raonic,0.1661,0,230,0,3
+2019-wimbledon-1213,2019-wimbledon,Karen Khachanov,Feliciano Lopez,0.7759,1,255,3,1
+2019-wimbledon-1216,2019-wimbledon,Pablo Cuevas,Jiri Vesely,0.7577,0,260,1,3
+2019-wimbledon-1217,2019-wimbledon,Sam Querrey,Andrey Rublev,0.5786,1,182,3,0
+2019-wimbledon-1218,2019-wimbledon,John Millman,Laslo Djere,0.4612,1,191,3,0
+2019-wimbledon-1219,2019-wimbledon,Gilles Simon,Tennys Sandgren,0.715,0,312,2,3
+2019-wimbledon-1220,2019-wimbledon,Marton Fucsovics,Fabio Fognini,0.3372,0,341,2,3
+2019-wimbledon-1221,2019-wimbledon,Marin Cilic,Joao Sousa,0.8005,0,195,0,3
+2019-wimbledon-1222,2019-wimbledon,Daniel Evans,Nikoloz Basilashvili,0.4796,1,211,3,0
+2019-wimbledon-1223,2019-wimbledon,Ricardas Berankis,Jo-Wilfried Tsonga,0.3553,0,171,0,3
+2019-wimbledon-1224,2019-wimbledon,Nick Kyrgios,Rafael Nadal,0.0444,0,237,1,3
+2019-wimbledon-1225,2019-wimbledon,Kei Nishikori,Cameron Norrie,0.7761,1,144,3,0
+2019-wimbledon-1226,2019-wimbledon,Steve Johnson,Alex De Minaur,0.378,1,299,3,2
+2019-wimbledon-1227,2019-wimbledon,Jan Lennard Struff,Taylor Fritz,0.5555,1,258,3,1
+2019-wimbledon-1228,2019-wimbledon,Mikhail Kukushkin,John Isner,0.2161,1,300,3,2
+2019-wimbledon-1229,2019-wimbledon,Matteo Berrettini,Marcos Baghdatis,0.7749,1,163,3,0
+2019-wimbledon-1230,2019-wimbledon,Dominik Koepfer,Diego Schwartzman,0.2215,0,188,0,3
+2019-wimbledon-1231,2019-wimbledon,Lucas Pouille,Gregoire Barrere,0.636,1,179,3,0
+2019-wimbledon-1232,2019-wimbledon,Jay Clarke,Roger Federer,0.0281,0,159,0,3
+2019-wimbledon-1301,2019-wimbledon,Novak Djokovic,Hubert Hurkacz,0.961,1,267,3,1
+2019-wimbledon-1302,2019-wimbledon,Felix Auger Aliassime,Ugo Humbert,0.675,0,184,0,3
+2019-wimbledon-1303,2019-wimbledon,Daniil Medvedev,David Goffin,0.5371,0,309,2,3
+2019-wimbledon-1304,2019-wimbledon,Fernando Verdasco,Thomas Fabbiano,0.7318,1,208,3,0
+2019-wimbledon-1305,2019-wimbledon,Kevin Anderson,Guido Pella,0.6223,0,215,0,3
+2019-wimbledon-1306,2019-wimbledon,Reilly Opelka,Milos Raonic,0.2377,0,161,0,3
+2019-wimbledon-1307,2019-wimbledon,Karen Khachanov,Roberto Bautista Agut,0.5499,0,165,0,3
+2019-wimbledon-1308,2019-wimbledon,Benoit Paire,Jiri Vesely,0.7003,1,277,3,1
+2019-wimbledon-1309,2019-wimbledon,Sam Querrey,John Millman,0.5394,1,203,3,0
+2019-wimbledon-1310,2019-wimbledon,Tennys Sandgren,Fabio Fognini,0.2427,1,226,3,0
+2019-wimbledon-1311,2019-wimbledon,Joao Sousa,Daniel Evans,0.4136,1,333,3,2
+2019-wimbledon-1312,2019-wimbledon,Jo-Wilfried Tsonga,Rafael Nadal,0.0473,0,144,0,3
+2019-wimbledon-1313,2019-wimbledon,Kei Nishikori,Steve Johnson,0.7923,1,176,3,0
+2019-wimbledon-1314,2019-wimbledon,Jan Lennard Struff,Mikhail Kukushkin,0.6412,0,309,1,3
+2019-wimbledon-1315,2019-wimbledon,Matteo Berrettini,Diego Schwartzman,0.5612,1,374,3,2
+2019-wimbledon-1316,2019-wimbledon,Lucas Pouille,Roger Federer,0.0804,0,208,0,3
+2019-wimbledon-1401,2019-wimbledon,Novak Djokovic,Ugo Humbert,0.9661,1,151,3,0
+2019-wimbledon-1402,2019-wimbledon,David Goffin,Fernando Verdasco,0.5945,1,255,3,1
+2019-wimbledon-1403,2019-wimbledon,Guido Pella,Milos Raonic,0.3637,1,321,3,2
+2019-wimbledon-1404,2019-wimbledon,Roberto Bautista Agut,Benoit Paire,0.64,1,192,3,0
+2019-wimbledon-1405,2019-wimbledon,Sam Querrey,Tennys Sandgren,0.6277,1,295,3,1
+2019-wimbledon-1406,2019-wimbledon,Joao Sousa,Rafael Nadal,0.0246,0,137,0,3
+2019-wimbledon-1407,2019-wimbledon,Kei Nishikori,Mikhail Kukushkin,0.8089,1,242,3,1
+2019-wimbledon-1408,2019-wimbledon,Matteo Berrettini,Roger Federer,0.1834,0,119,0,3
+2019-wimbledon-1501,2019-wimbledon,Novak Djokovic,David Goffin,0.893,1,159,3,0
+2019-wimbledon-1502,2019-wimbledon,Guido Pella,Roberto Bautista Agut,0.4493,0,273,1,3
+2019-wimbledon-1503,2019-wimbledon,Sam Querrey,Rafael Nadal,0.0523,0,184,0,3
+2019-wimbledon-1504,2019-wimbledon,Kei Nishikori,Roger Federer,0.2378,0,244,1,3
+2019-wimbledon-1601,2019-wimbledon,Novak Djokovic,Roberto Bautista Agut,0.8843,1,221,3,1
+2019-wimbledon-1602,2019-wimbledon,Rafael Nadal,Roger Federer,0.6274,0,243,1,3
+2019-wimbledon-1701,2019-wimbledon,Novak Djokovic,Roger Federer,0.6127,1,422,3,2
+2020-usopen-1101,2020-usopen,Novak Djokovic,Damir Dzumhur,0.9805,1,177,3,0
+2020-usopen-1102,2020-usopen,Kyle Edmund,Alexander Bublik,0.6117,1,233,3,1
+2020-usopen-1103,2020-usopen,Joao Sousa,Michael Mmoh,0.6327,0,210,1,3
+2020-usopen-1104,2020-usopen,Pedro Martinez,Jan Lennard Struff,0.2655,0,195,0,3
+2020-usopen-1105,2020-usopen,Pablo Carreno Busta,Yasutaka Uchiyama,0.6648,1,297,3,2
+2020-usopen-1106,2020-usopen,Mitchell Krueger,Pedro Sousa,0.4029,1,236,3,1
+2020-usopen-1107,2020-usopen,Federico Gaio,Ricardas Berankis,0.4288,0,254,1,3
+2020-usopen-1108,2020-usopen,Steve Johnson,John Isner,0.3129,1,356,3,2
+2020-usopen-1109,2020-usopen,Denis Shapovalov,Sebastian Korda,0.808,1,239,3,1
+2020-usopen-1110,2020-usopen,Thai Son Kwiatkowski,Soon Woo Kwon,0.3304,0,227,1,3
+2020-usopen-1111,2020-usopen,Mohamed Safwat,Gilles Simon,0.2734,0,180,0,3
+2020-usopen-1112,2020-usopen,Dominik Koepfer,Taylor Fritz,0.3495,0,244,1,3
+2020-usopen-1113,2020-usopen,Filip Krajinovic,Mikael Ymer,0.6526,1,176,3,0
+2020-usopen-1114,2020-usopen,Marcos Giron,Marc Polmans,0.5167,1,318,3,2
+2020-usopen-1115,2020-usopen,Lloyd Harris,Marco Cecchinato,0.5347,1,183,3,0
+2020-usopen-1116,2020-usopen,Reilly Opelka,David Goffin,0.3364,0,242,1,3
+2020-usopen-1117,2020-usopen,Stefanos Tsitsipas,Albert Ramos,0.7845,1,141,3,0
+2020-usopen-1119,2020-usopen,Juan Ignacio Londero,Evgeny Donskoy,0.6889,1,169,3,0
+2020-usopen-1120,2020-usopen,Pablo Andujar,Borna Coric,0.3684,0,181,0,3
+2020-usopen-1121,2020-usopen,Dusan Lajovic,Egor Gerasimov,0.5873,0,223,1,3
+2020-usopen-1122,2020-usopen,Stefano Travaglia,Jordan Thompson,0.4577,0,220,1,3
+2020-usopen-1123,2020-usopen,Attila Balazs,Mikhail Kukushkin,0.547,0,181,0,3
+2020-usopen-1125,2020-usopen,Diego Schwartzman,Cameron Norrie,0.763,0,346,2,3
+2020-usopen-1127,2020-usopen,Alejandro Davidovich Fokina,Dennis Novak,0.4265,1,269,3,2
+2020-usopen-1128,2020-usopen,Peter Gojowczyk,Hubert Hurkacz,0.2961,0,181,0,3
+2020-usopen-1129,2020-usopen,Adrian Mannarino,Lorenzo Sonego,0.5508,1,198,3,1
+2020-usopen-1130,2020-usopen,Jack Sock,Pablo Cuevas,0.2273,1,294,3,2
+2020-usopen-1131,2020-usopen,Paolo Lorenzi,Brandon Nakashima,0.5426,0,171,0,3
+2020-usopen-1132,2020-usopen,Kevin Anderson,Alexander Zverev,0.2061,0,266,1,3
+2020-usopen-1133,2020-usopen,Matteo Berrettini,Go Soeda,0.837,1,166,3,0
+2020-usopen-1134,2020-usopen,Yuichi Sugita,Ugo Humbert,0.3383,0,168,0,3
+2020-usopen-1135,2020-usopen,Emil Ruusuvuori,Aljaz Bedene,0.4381,1,269,3,2
+2020-usopen-1136,2020-usopen,Mackenzie Mcdonald,Casper Ruud,0.2168,0,316,2,3
+2020-usopen-1137,2020-usopen,Ernesto Escobedo,Kamil Majchrzak,0.4088,1,192,3,0
+2020-usopen-1138,2020-usopen,Salvatore Caruso,James Duckworth,0.4994,1,279,3,1
+2020-usopen-1139,2020-usopen,Taro Daniel,Gregoire Barrere,0.4579,0,229,1,3
+2020-usopen-1140,2020-usopen,Jeremy Chardy,Andrey Rublev,0.243,0,215,0,3
+2020-usopen-1141,2020-usopen,Grigor Dimitrov,Tommy Paul,0.6215,1,159,3,0
+2020-usopen-1142,2020-usopen,Marton Fucsovics,Hugo Dellien,0.5993,1,145,3,0
+2020-usopen-1143,2020-usopen,Frances Tiafoe,Andreas Seppi,0.5014,1,260,3,1
+2020-usopen-1144,2020-usopen,John Millman,Nikoloz Basilashvili,0.5553,1,175,3,0
+2020-usopen-1146,2020-usopen,Feliciano Lopez,Roberto Carballes Baena,0.5693,0,249,1,3
+2020-usopen-1147,2020-usopen,Christopher Oconnell,Laslo Djere,0.454,1,270,3,1
+2020-usopen-1148,2020-usopen,Federico Delbonis,Daniil Medvedev,0.128,0,150,0,3
+2020-usopen-1149,2020-usopen,Roberto Bautista Agut,Tennys Sandgren,0.7813,1,224,3,0
+2020-usopen-1151,2020-usopen,Vasek Pospisil,Philipp Kohlschreiber,0.4313,1,248,3,0
+2020-usopen-1152,2020-usopen,Leonardo Mayer,Milos Raonic,0.1652,0,148,0,3
+2020-usopen-1153,2020-usopen,Alex De Minaur,Andrej Martin,0.7336,1,199,3,0
+2020-usopen-1154,2020-usopen,Ivo Karlovic,Richard Gasquet,0.3826,0,192,0,3
+2020-usopen-1156,2020-usopen,Jannik Sinner,Karen Khachanov,0.2915,0,350,2,3
+2020-usopen-1157,2020-usopen,Felix Auger Aliassime,Thiago Monteiro,0.6719,1,295,3,1
+2020-usopen-1158,2020-usopen,Andy Murray,Yoshihito Nishioka,0.4387,1,355,3,2
+2020-usopen-1159,2020-usopen,Corentin Moutet,Jiri Vesely,0.3999,1,204,3,0
+2020-usopen-1160,2020-usopen,Thiago Seyboth Wild,Daniel Evans,0.3416,0,175,0,3
+2020-usopen-1161,2020-usopen,Marin Cilic,Denis Kudla,0.7622,1,318,3,2
+2020-usopen-1162,2020-usopen,Norbert Gombos,Radu Albot,0.4591,1,192,3,0
+2020-usopen-1163,2020-usopen,Sumit Nagal,Bradley Klahn,0.5077,1,204,3,1
+2020-usopen-1201,2020-usopen,Novak Djokovic,Kyle Edmund,0.937,1,247,3,1
+2020-usopen-1202,2020-usopen,Michael Mmoh,Jan Lennard Struff,0.2076,0,153,0,3
+2020-usopen-1203,2020-usopen,Pablo Carreno Busta,Mitchell Krueger,0.7755,1,124,3,0
+2020-usopen-1204,2020-usopen,Ricardas Berankis,Steve Johnson,0.4765,1,240,3,1
+2020-usopen-1205,2020-usopen,Denis Shapovalov,Soon Woo Kwon,0.6598,1,257,3,1
+2020-usopen-1206,2020-usopen,Gilles Simon,Taylor Fritz,0.485,0,169,0,3
+2020-usopen-1207,2020-usopen,Filip Krajinovic,Marcos Giron,0.7082,1,163,3,0
+2020-usopen-1208,2020-usopen,Lloyd Harris,David Goffin,0.1785,0,256,1,3
+2020-usopen-1211,2020-usopen,Egor Gerasimov,Jordan Thompson,0.5112,0,220,1,3
+2020-usopen-1212,2020-usopen,Mikhail Kukushkin,Cristian Garin,0.3095,1,300,3,2
+2020-usopen-1213,2020-usopen,Cameron Norrie,Federico Coria,0.5508,1,192,3,0
+2020-usopen-1215,2020-usopen,Adrian Mannarino,Jack Sock,0.794,1,196,3,0
+2020-usopen-1216,2020-usopen,Brandon Nakashima,Alexander Zverev,0.0943,0,266,1,3
+2020-usopen-1217,2020-usopen,Matteo Berrettini,Ugo Humbert,0.6892,1,187,3,0
+2020-usopen-1219,2020-usopen,Ernesto Escobedo,Salvatore Caruso,0.4189,0,266,1,3
+2020-usopen-1220,2020-usopen,Gregoire Barrere,Andrey Rublev,0.1762,0,181,0,3
+2020-usopen-1221,2020-usopen,Grigor Dimitrov,Marton Fucsovics,0.6377,0,381,2,3
+2020-usopen-1222,2020-usopen,Frances Tiafoe,John Millman,0.3874,1,327,3,2
+2020-usopen-1224,2020-usopen,Christopher Oconnell,Daniil Medvedev,0.104,0,185,0,3
+2020-usopen-1226,2020-usopen,Vasek Pospisil,Milos Raonic,0.1787,1,265,3,1
+2020-usopen-1229,2020-usopen,Felix Auger Aliassime,Andy Murray,0.6811,1,165,3,0
+2020-usopen-1230,2020-usopen,Corentin Moutet,Daniel Evans,0.317,1,313,3,1
+2020-usopen-1231,2020-usopen,Marin Cilic,Norbert Gombos,0.7421,1,251,3,1
+2020-usopen-1232,2020-usopen,Sumit Nagal,Dominic Thiem,0.0792,0,164,0,3
+2020-usopen-1301,2020-usopen,Novak Djokovic,Jan Lennard Struff,0.9189,1,157,3,0
+2020-usopen-1302,2020-usopen,Pablo Carreno Busta,Ricardas Berankis,0.648,1,163,3,0
+2020-usopen-1303,2020-usopen,Denis Shapovalov,Taylor Fritz,0.5469,1,293,3,2
+2020-usopen-1304,2020-usopen,Filip Krajinovic,David Goffin,0.3672,0,185,0,3
+2020-usopen-1305,2020-usopen,Stefanos Tsitsipas,Borna Coric,0.7111,0,350,2,3
+2020-usopen-1306,2020-usopen,Jordan Thompson,Mikhail Kukushkin,0.5781,1,183,3,0
+2020-usopen-1307,2020-usopen,Cameron Norrie,Alejandro Davidovich Fokina,0.5779,0,232,1,3
+2020-usopen-1308,2020-usopen,Adrian Mannarino,Alexander Zverev,0.2352,0,237,1,3
+2020-usopen-1309,2020-usopen,Matteo Berrettini,Casper Ruud,0.6745,1,174,3,0
+2020-usopen-1310,2020-usopen,Salvatore Caruso,Andrey Rublev,0.164,0,130,0,3
+2020-usopen-1311,2020-usopen,Marton Fucsovics,Frances Tiafoe,0.5717,0,146,0,3
+2020-usopen-1313,2020-usopen,Roberto Bautista Agut,Vasek Pospisil,0.8341,0,292,2,3
+2020-usopen-1314,2020-usopen,Alex De Minaur,Karen Khachanov,0.4688,1,278,3,2
+2020-usopen-1315,2020-usopen,Felix Auger Aliassime,Corentin Moutet,0.7183,1,152,3,0
+2020-usopen-1316,2020-usopen,Marin Cilic,Dominic Thiem,0.2667,0,202,1,3
+2020-usopen-1402,2020-usopen,Denis Shapovalov,David Goffin,0.3906,1,287,3,1
+2020-usopen-1403,2020-usopen,Borna Coric,Jordan Thompson,0.6085,1,167,3,0
+2020-usopen-1404,2020-usopen,Alejandro Davidovich Fokina,Alexander Zverev,0.1257,0,152,0,3
+2020-usopen-1405,2020-usopen,Matteo Berrettini,Andrey Rublev,0.4964,0,227,1,3
+2020-usopen-1406,2020-usopen,Frances Tiafoe,Daniil Medvedev,0.1324,0,130,0,3
+2020-usopen-1407,2020-usopen,Vasek Pospisil,Alex De Minaur,0.2771,0,195,0,3
+2020-usopen-1408,2020-usopen,Felix Auger Aliassime,Dominic Thiem,0.2484,0,168,0,3
+2020-usopen-1501,2020-usopen,Pablo Carreno Busta,Denis Shapovalov,0.4482,1,313,3,2
+2020-usopen-1502,2020-usopen,Borna Coric,Alexander Zverev,0.2901,0,268,1,3
+2020-usopen-1503,2020-usopen,Andrey Rublev,Daniil Medvedev,0.3912,0,197,0,3
+2020-usopen-1504,2020-usopen,Alex De Minaur,Dominic Thiem,0.2729,0,165,0,3
+2020-usopen-1601,2020-usopen,Pablo Carreno Busta,Alexander Zverev,0.2767,0,287,2,3
+2020-usopen-1602,2020-usopen,Daniil Medvedev,Dominic Thiem,0.4756,0,240,0,3
+2020-usopen-1701,2020-usopen,Alexander Zverev,Dominic Thiem,0.4168,0,322,2,3
+2021-usopen-1101,2021-usopen,Novak Djokovic,Holger Rune,0.9865,1,190,3,1
+2021-usopen-1102,2021-usopen,Tallon Griekspoor,Jan Lennard Struff,0.3115,1,341,3,2
+2021-usopen-1103,2021-usopen,Salvatore Caruso,Kei Nishikori,0.2748,0,219,1,3
+2021-usopen-1104,2021-usopen,Mackenzie Mcdonald,David Goffin,0.3904,1,202,3,0
+2021-usopen-1105,2021-usopen,Aslan Karatsev,Jaume Munar,0.6869,1,238,3,1
+2021-usopen-1106,2021-usopen,Jordan Thompson,Gianluca Mager,0.5648,1,307,3,2
+2021-usopen-1107,2021-usopen,Jenson Brooksby,Mikael Ymer,0.5533,1,275,3,1
+2021-usopen-1108,2021-usopen,Taylor Fritz,Alex De Minaur,0.3624,1,254,3,1
+2021-usopen-1109,2021-usopen,Hubert Hurkacz,Egor Gerasimov,0.7205,1,170,3,0
+2021-usopen-1110,2021-usopen,Andreas Seppi,Marton Fucsovics,0.3467,1,320,3,2
+2021-usopen-1111,2021-usopen,Denis Kudla,Laslo Djere,0.3542,1,284,3,1
+2021-usopen-1112,2021-usopen,Oscar Otte,Lorenzo Sonego,0.2472,1,323,3,1
+2021-usopen-1113,2021-usopen,Fabio Fognini,Vasek Pospisil,0.5693,0,276,2,3
+2021-usopen-1114,2021-usopen,Tennys Sandgren,Ilya Ivashka,0.3396,0,204,0,3
+2021-usopen-1116,2021-usopen,Jeremy Chardy,Matteo Berrettini,0.1243,0,220,0,3
+2021-usopen-1117,2021-usopen,Alexander Zverev,Sam Querrey,0.8799,1,170,3,0
+2021-usopen-1118,2021-usopen,Albert Ramos,Lucas Pouille,0.705,1,326,3,2
+2021-usopen-1119,2021-usopen,Yoshihito Nishioka,Jack Sock,0.5736,0,241,1,3
+2021-usopen-1120,2021-usopen,Yannick Hanfmann,Alexander Bublik,0.3729,0,193,1,3
+2021-usopen-1121,2021-usopen,Gael Monfils,Federico Coria,0.6701,1,143,3,0
+2021-usopen-1122,2021-usopen,Steve Johnson,Maximilian Marterer,0.6478,1,289,3,1
+2021-usopen-1123,2021-usopen,Marco Cecchinato,Zachary Svajda,0.8348,0,272,1,3
+2021-usopen-1124,2021-usopen,Max Purcell,Jannik Sinner,0.1574,0,232,1,3
+2021-usopen-1125,2021-usopen,Pablo Carreno Busta,Maxime Cressy,0.8218,0,303,2,3
+2021-usopen-1127,2021-usopen,Lorenzo Musetti,Emilio Nava,0.8094,1,227,3,1
+2021-usopen-1128,2021-usopen,Soon Woo Kwon,Reilly Opelka,0.4001,0,204,0,3
+2021-usopen-1129,2021-usopen,Karen Khachanov,Lloyd Harris,0.605,0,247,2,3
+2021-usopen-1130,2021-usopen,Pablo Cuevas,Ernesto Escobedo,0.6505,0,145,0,3
+2021-usopen-1131,2021-usopen,Roberto Carballes Baena,Tommy Paul,0.4194,1,249,3,1
+2021-usopen-1132,2021-usopen,Federico Delbonis,Denis Shapovalov,0.3122,0,150,0,3
+2021-usopen-1133,2021-usopen,Andrey Rublev,Ivo Karlovic,0.9339,1,167,3,0
+2021-usopen-1134,2021-usopen,Pedro Martinez,James Duckworth,0.52,1,314,3,2
+2021-usopen-1135,2021-usopen,Frances Tiafoe,Christopher Eubanks,0.7171,1,272,3,1
+2021-usopen-1136,2021-usopen,Guido Pella,Filip Krajinovic,0.331,1,260,3,1
+2021-usopen-1137,2021-usopen,Roberto Bautista Agut,Nick Kyrgios,0.7235,1,147,3,0
+2021-usopen-1138,2021-usopen,Kamil Majchrzak,Emil Ruusuvuori,0.3197,0,215,1,3
+2021-usopen-1139,2021-usopen,Feliciano Lopez,Bernabe Zapata Miralles,0.5192,0,298,2,3
+2021-usopen-1140,2021-usopen,Evgeny Donskoy,Felix Auger Aliassime,0.141,0,297,1,3
+2021-usopen-1141,2021-usopen,Cristian Garin,Norbert Gombos,0.7379,1,238,3,1
+2021-usopen-1142,2021-usopen,Henri Laaksonen,John Millman,0.3769,1,200,3,0
+2021-usopen-1143,2021-usopen,Dusan Lajovic,Benoit Paire,0.5925,1,251,3,1
+2021-usopen-1144,2021-usopen,Peter Gojowczyk,Ugo Humbert,0.2476,1,261,3,2
+2021-usopen-1145,2021-usopen,Cameron Norrie,Carlos Alcaraz,0.5762,0,170,0,3
+2021-usopen-1146,2021-usopen,Miomir Kecmanovic,Arthur Rinderknech,0.497,0,340,2,3
+2021-usopen-1147,2021-usopen,Pierre Hugues Herbert,Adrian Mannarino,0.4543,0,314,2,3
+2021-usopen-1148,2021-usopen,Andy Murray,Stefanos Tsitsipas,0.0767,0,309,2,3
+2021-usopen-1149,2021-usopen,Casper Ruud,Yuichi Sugita,0.9051,1,144,3,0
+2021-usopen-1150,2021-usopen,Botic Van De Zandschulp,Carlos Taberner,0.4963,1,287,3,2
+2021-usopen-1151,2021-usopen,Facundo Bagnis,Taro Daniel,0.6168,1,144,3,0
+2021-usopen-1152,2021-usopen,Marco Trungelliti,Alejandro Davidovich Fokina,0.2338,1,355,3,2
+2021-usopen-1153,2021-usopen,John Isner,Brandon Nakashima,0.6484,0,209,0,3
+2021-usopen-1154,2021-usopen,Alex Molcan,Cem Ilkel,0.6113,1,202,3,1
+2021-usopen-1155,2021-usopen,Jiri Vesely,Kevin Anderson,0.4553,0,330,2,3
+2021-usopen-1156,2021-usopen,Ricardas Berankis,Diego Schwartzman,0.1898,0,192,0,3
+2021-usopen-1158,2021-usopen,Alexei Popyrin,Radu Albot,0.5872,1,230,3,1
+2021-usopen-1159,2021-usopen,Marcos Giron,Antoine Hoang,0.6008,1,203,3,0
+2021-usopen-1160,2021-usopen,Thiago Monteiro,Daniel Evans,0.3779,0,246,1,3
+2021-usopen-1162,2021-usopen,Mikhail Kukushkin,Pablo Andujar,0.3951,0,298,2,3
+2021-usopen-1163,2021-usopen,Dominik Koepfer,Quentin Halys,0.6914,1,318,3,2
+2021-usopen-1164,2021-usopen,Richard Gasquet,Daniil Medvedev,0.0685,0,173,0,3
+2021-usopen-1201,2021-usopen,Novak Djokovic,Tallon Griekspoor,0.9865,1,148,3,0
+2021-usopen-1202,2021-usopen,Kei Nishikori,Mackenzie Mcdonald,0.5582,1,338,3,2
+2021-usopen-1203,2021-usopen,Aslan Karatsev,Jordan Thompson,0.6737,1,347,3,2
+2021-usopen-1204,2021-usopen,Jenson Brooksby,Taylor Fritz,0.3955,1,323,3,1
+2021-usopen-1205,2021-usopen,Hubert Hurkacz,Andreas Seppi,0.7357,0,247,1,3
+2021-usopen-1206,2021-usopen,Denis Kudla,Oscar Otte,0.5416,0,194,0,3
+2021-usopen-1207,2021-usopen,Vasek Pospisil,Ilya Ivashka,0.435,0,193,0,3
+2021-usopen-1208,2021-usopen,Corentin Moutet,Matteo Berrettini,0.1021,0,261,1,3
+2021-usopen-1209,2021-usopen,Alexander Zverev,Albert Ramos,0.8572,1,117,3,0
+2021-usopen-1210,2021-usopen,Jack Sock,Alexander Bublik,0.3261,1,328,3,2
+2021-usopen-1211,2021-usopen,Gael Monfils,Steve Johnson,0.6931,1,257,3,1
+2021-usopen-1212,2021-usopen,Zachary Svajda,Jannik Sinner,0.0515,0,297,1,3
+2021-usopen-1214,2021-usopen,Lorenzo Musetti,Reilly Opelka,0.4404,0,202,0,3
+2021-usopen-1215,2021-usopen,Lloyd Harris,Ernesto Escobedo,0.7146,1,176,3,0
+2021-usopen-1216,2021-usopen,Roberto Carballes Baena,Denis Shapovalov,0.2022,0,166,0,3
+2021-usopen-1217,2021-usopen,Andrey Rublev,Pedro Martinez,0.8702,1,250,3,1
+2021-usopen-1218,2021-usopen,Frances Tiafoe,Guido Pella,0.589,1,157,3,0
+2021-usopen-1219,2021-usopen,Roberto Bautista Agut,Emil Ruusuvuori,0.6983,1,141,3,0
+2021-usopen-1220,2021-usopen,Bernabe Zapata Miralles,Felix Auger Aliassime,0.1827,0,186,0,3
+2021-usopen-1222,2021-usopen,Dusan Lajovic,Peter Gojowczyk,0.6669,0,319,2,3
+2021-usopen-1223,2021-usopen,Carlos Alcaraz,Arthur Rinderknech,0.5817,1,231,3,1
+2021-usopen-1224,2021-usopen,Adrian Mannarino,Stefanos Tsitsipas,0.1172,0,221,1,3
+2021-usopen-1225,2021-usopen,Casper Ruud,Botic Van De Zandschulp,0.8503,0,239,1,3
+2021-usopen-1226,2021-usopen,Facundo Bagnis,Marco Trungelliti,0.6738,1,246,3,1
+2021-usopen-1227,2021-usopen,Brandon Nakashima,Alex Molcan,0.6044,0,302,2,3
+2021-usopen-1230,2021-usopen,Marcos Giron,Daniel Evans,0.3202,0,222,1,3
+2021-usopen-1231,2021-usopen,Philipp Kohlschreiber,Pablo Andujar,0.5073,0,175,0,3
+2021-usopen-1232,2021-usopen,Dominik Koepfer,Daniil Medvedev,0.0752,0,148,0,3
+2021-usopen-1301,2021-usopen,Novak Djokovic,Kei Nishikori,0.9549,1,274,3,1
+2021-usopen-1302,2021-usopen,Aslan Karatsev,Jenson Brooksby,0.7091,0,271,2,3
+2021-usopen-1303,2021-usopen,Andreas Seppi,Oscar Otte,0.5683,0,217,1,3
+2021-usopen-1304,2021-usopen,Ilya Ivashka,Matteo Berrettini,0.1906,0,298,2,3
+2021-usopen-1306,2021-usopen,Gael Monfils,Jannik Sinner,0.4267,0,336,2,3
+2021-usopen-1307,2021-usopen,Nikoloz Basilashvili,Reilly Opelka,0.4215,0,197,0,3
+2021-usopen-1308,2021-usopen,Lloyd Harris,Denis Shapovalov,0.3013,1,182,3,0
+2021-usopen-1309,2021-usopen,Andrey Rublev,Frances Tiafoe,0.8464,0,338,2,3
+2021-usopen-1310,2021-usopen,Roberto Bautista Agut,Felix Auger Aliassime,0.5119,0,305,2,3
+2021-usopen-1311,2021-usopen,Henri Laaksonen,Peter Gojowczyk,0.5335,0,214,1,3
+2021-usopen-1312,2021-usopen,Carlos Alcaraz,Stefanos Tsitsipas,0.1496,1,326,3,2
+2021-usopen-1313,2021-usopen,Botic Van De Zandschulp,Facundo Bagnis,0.4479,1,223,3,1
+2021-usopen-1314,2021-usopen,Alex Molcan,Diego Schwartzman,0.1868,0,176,0,3
+2021-usopen-1315,2021-usopen,Alexei Popyrin,Daniel Evans,0.3482,0,311,2,3
+2021-usopen-1316,2021-usopen,Pablo Andujar,Daniil Medvedev,0.0504,0,166,0,3
+2021-usopen-1401,2021-usopen,Novak Djokovic,Jenson Brooksby,0.9729,1,211,3,1
+2021-usopen-1402,2021-usopen,Oscar Otte,Matteo Berrettini,0.0923,0,201,1,3
+2021-usopen-1403,2021-usopen,Alexander Zverev,Jannik Sinner,0.7406,1,213,3,0
+2021-usopen-1404,2021-usopen,Reilly Opelka,Lloyd Harris,0.5306,0,238,1,3
+2021-usopen-1405,2021-usopen,Frances Tiafoe,Felix Auger Aliassime,0.3002,0,263,1,3
+2021-usopen-1406,2021-usopen,Peter Gojowczyk,Carlos Alcaraz,0.2979,0,291,2,3
+2021-usopen-1407,2021-usopen,Botic Van De Zandschulp,Diego Schwartzman,0.1952,1,312,3,2
+2021-usopen-1408,2021-usopen,Daniel Evans,Daniil Medvedev,0.1234,0,155,0,3
+2021-usopen-1501,2021-usopen,Novak Djokovic,Matteo Berrettini,0.7912,1,264,3,1
+2021-usopen-1502,2021-usopen,Alexander Zverev,Lloyd Harris,0.855,1,187,3,0
+2021-usopen-1504,2021-usopen,Botic Van De Zandschulp,Daniil Medvedev,0.0511,0,213,1,3
+2021-usopen-1601,2021-usopen,Novak Djokovic,Alexander Zverev,0.7512,1,274,3,2
+2021-usopen-1602,2021-usopen,Felix Auger Aliassime,Daniil Medvedev,0.1977,0,177,0,3
+2021-usopen-1701,2021-usopen,Novak Djokovic,Daniil Medvedev,0.6599,0,182,0,3
+2021-wimbledon-1101,2021-wimbledon,Novak Djokovic,Jack Draper,0.9932,1,187,3,1
+2021-wimbledon-1102,2021-wimbledon,Tomas Barrios Vera,Kevin Anderson,0.2856,0,275,1,3
+2021-wimbledon-1103,2021-wimbledon,Andreas Seppi,Joao Sousa,0.5884,1,295,3,1
+2021-wimbledon-1105,2021-wimbledon,Cristian Garin,Bernabe Zapata Miralles,0.7624,1,322,3,2
+2021-wimbledon-1106,2021-wimbledon,Marc Polmans,Yen Hsun Lu,0.7653,1,217,3,1
+2021-wimbledon-1107,2021-wimbledon,Pedro Martinez,Stefano Travaglia,0.529,1,237,3,1
+2021-wimbledon-1108,2021-wimbledon,Christopher Oconnell,Gael Monfils,0.2223,0,334,2,3
+2021-wimbledon-1109,2021-wimbledon,Diego Schwartzman,Benoit Paire,0.7959,1,161,3,0
+2021-wimbledon-1110,2021-wimbledon,Marco Cecchinato,Liam Broady,0.617,0,162,0,3
+2021-wimbledon-1111,2021-wimbledon,Jiri Vesely,Yannick Hanfmann,0.5834,1,185,3,0
+2021-wimbledon-1112,2021-wimbledon,Marton Fucsovics,Jannik Sinner,0.3831,1,271,3,1
+2021-wimbledon-1115,2021-wimbledon,Lloyd Harris,Ricardas Berankis,0.585,1,241,3,0
+2021-wimbledon-1117,2021-wimbledon,Stefanos Tsitsipas,Frances Tiafoe,0.8783,0,181,0,3
+2021-wimbledon-1118,2021-wimbledon,Roberto Carballes Baena,Vasek Pospisil,0.4451,0,158,0,3
+2021-wimbledon-1119,2021-wimbledon,Egor Gerasimov,Jay Clarke,0.7161,1,250,3,1
+2021-wimbledon-1120,2021-wimbledon,Mackenzie Mcdonald,Karen Khachanov,0.2982,0,264,1,3
+2021-wimbledon-1121,2021-wimbledon,Daniel Evans,Feliciano Lopez,0.7084,1,184,3,0
+2021-wimbledon-1123,2021-wimbledon,Zhizhen Zhang,Antoine Hoang,0.5052,0,327,2,3
+2021-wimbledon-1124,2021-wimbledon,Sebastian Korda,Alex De Minaur,0.3369,1,307,3,1
+2021-wimbledon-1125,2021-wimbledon,Denis Shapovalov,Philipp Kohlschreiber,0.7985,1,311,3,2
+2021-wimbledon-1126,2021-wimbledon,Pierre Hugues Herbert,Pablo Andujar,0.5145,0,447,2,3
+2021-wimbledon-1127,2021-wimbledon,Oscar Otte,Arthur Rinderknech,0.4222,1,392,3,2
+2021-wimbledon-1128,2021-wimbledon,Andy Murray,Nikoloz Basilashvili,0.3604,1,253,3,1
+2021-wimbledon-1129,2021-wimbledon,Reilly Opelka,Dominik Koepfer,0.5603,0,187,0,3
+2021-wimbledon-1130,2021-wimbledon,Soon Woo Kwon,Daniel Masur,0.6954,1,252,3,1
+2021-wimbledon-1131,2021-wimbledon,Facundo Bagnis,Miomir Kecmanovic,0.45,0,249,1,3
+2021-wimbledon-1132,2021-wimbledon,John Millman,Roberto Bautista Agut,0.232,0,228,1,3
+2021-wimbledon-1133,2021-wimbledon,Matteo Berrettini,Guido Pella,0.835,1,200,3,1
+2021-wimbledon-1134,2021-wimbledon,Botic Van De Zandschulp,Gregoire Barrere,0.5356,1,260,3,1
+2021-wimbledon-1135,2021-wimbledon,Corentin Moutet,Aljaz Bedene,0.4537,0,143,0,3
+2021-wimbledon-1136,2021-wimbledon,Yoshihito Nishioka,John Isner,0.3474,1,306,3,2
+2021-wimbledon-1137,2021-wimbledon,Aslan Karatsev,Jeremy Chardy,0.7569,0,219,0,3
+2021-wimbledon-1138,2021-wimbledon,Jaume Munar,Ilya Ivashka,0.5365,0,209,0,3
+2021-wimbledon-1139,2021-wimbledon,Kei Nishikori,Alexei Popyrin,0.5692,1,190,3,0
+2021-wimbledon-1140,2021-wimbledon,Jordan Thompson,Casper Ruud,0.2024,1,312,3,2
+2021-wimbledon-1141,2021-wimbledon,Felix Auger Aliassime,Thiago Monteiro,0.6363,1,175,3,0
+2021-wimbledon-1142,2021-wimbledon,Jo-Wilfried Tsonga,Mikael Ymer,0.5697,0,365,2,3
+2021-wimbledon-1143,2021-wimbledon,Juan Ignacio Londero,Gianluca Mager,0.4259,0,251,1,3
+2021-wimbledon-1144,2021-wimbledon,Nick Kyrgios,Ugo Humbert,0.4205,1,309,3,2
+2021-wimbledon-1145,2021-wimbledon,Taylor Fritz,Brandon Nakashima,0.7002,1,241,3,1
+2021-wimbledon-1146,2021-wimbledon,Steve Johnson,Dennis Novak,0.5726,1,199,3,0
+2021-wimbledon-1148,2021-wimbledon,Tallon Griekspoor,Alexander Zverev,0.0699,0,155,0,3
+2021-wimbledon-1151,2021-wimbledon,Filip Krajinovic,Alex Bolt,0.717,0,211,0,3
+2021-wimbledon-1152,2021-wimbledon,Lucas Pouille,Cameron Norrie,0.3002,0,263,1,3
+2021-wimbledon-1153,2021-wimbledon,Lorenzo Sonego,Pedro Sousa,0.7445,1,179,3,0
+2021-wimbledon-1154,2021-wimbledon,Daniel Elahi Galan,Federico Coria,0.4991,1,277,3,1
+2021-wimbledon-1155,2021-wimbledon,James Duckworth,Radu Albot,0.4967,1,200,3,0
+2021-wimbledon-1156,2021-wimbledon,Sam Querrey,Pablo Carreno Busta,0.3113,1,198,3,0
+2021-wimbledon-1157,2021-wimbledon,Hubert Hurkacz,Lorenzo Musetti,0.6124,1,178,3,0
+2021-wimbledon-1158,2021-wimbledon,Emil Ruusuvuori,Marcos Giron,0.559,0,270,2,3
+2021-wimbledon-1159,2021-wimbledon,Mikhail Kukushkin,Alexander Bublik,0.3618,0,135,0,3
+2021-wimbledon-1160,2021-wimbledon,Fernando Verdasco,Grigor Dimitrov,0.2625,0,232,1,3
+2021-wimbledon-1161,2021-wimbledon,Marin Cilic,Salvatore Caruso,0.7656,1,217,3,0
+2021-wimbledon-1162,2021-wimbledon,Marco Trungelliti,Benjamin Bonzi,0.4138,0,244,2,3
+2021-wimbledon-1163,2021-wimbledon,Yasutaka Uchiyama,Carlos Alcaraz,0.3542,0,355,2,3
+2021-wimbledon-1164,2021-wimbledon,Jan Lennard Struff,Daniil Medvedev,0.1135,0,257,1,3
+2021-wimbledon-1201,2021-wimbledon,Novak Djokovic,Kevin Anderson,0.9641,1,149,3,0
+2021-wimbledon-1202,2021-wimbledon,Andreas Seppi,Denis Kudla,0.5346,0,152,0,3
+2021-wimbledon-1203,2021-wimbledon,Cristian Garin,Marc Polmans,0.786,1,291,3,1
+2021-wimbledon-1204,2021-wimbledon,Pedro Martinez,Gael Monfils,0.2718,1,265,3,1
+2021-wimbledon-1205,2021-wimbledon,Diego Schwartzman,Liam Broady,0.8652,1,250,3,1
+2021-wimbledon-1207,2021-wimbledon,Fabio Fognini,Laslo Djere,0.5134,1,215,3,1
+2021-wimbledon-1208,2021-wimbledon,Lloyd Harris,Andrey Rublev,0.1499,0,145,0,3
+2021-wimbledon-1209,2021-wimbledon,Frances Tiafoe,Vasek Pospisil,0.5203,1,191,3,0
+2021-wimbledon-1210,2021-wimbledon,Egor Gerasimov,Karen Khachanov,0.328,0,173,0,3
+2021-wimbledon-1211,2021-wimbledon,Daniel Evans,Dusan Lajovic,0.5842,1,169,3,0
+2021-wimbledon-1212,2021-wimbledon,Antoine Hoang,Sebastian Korda,0.2539,0,253,0,3
+2021-wimbledon-1214,2021-wimbledon,Oscar Otte,Andy Murray,0.4461,0,293,2,3
+2021-wimbledon-1215,2021-wimbledon,Dominik Koepfer,Soon Woo Kwon,0.5238,1,371,3,2
+2021-wimbledon-1216,2021-wimbledon,Miomir Kecmanovic,Roberto Bautista Agut,0.2156,0,318,2,3
+2021-wimbledon-1217,2021-wimbledon,Matteo Berrettini,Botic Van De Zandschulp,0.8904,1,203,3,0
+2021-wimbledon-1218,2021-wimbledon,Aljaz Bedene,Yoshihito Nishioka,0.5175,1,131,3,0
+2021-wimbledon-1219,2021-wimbledon,Jeremy Chardy,Ilya Ivashka,0.4588,0,207,1,3
+2021-wimbledon-1220,2021-wimbledon,Kei Nishikori,Jordan Thompson,0.61,0,254,1,3
+2021-wimbledon-1221,2021-wimbledon,Felix Auger Aliassime,Mikael Ymer,0.7818,1,218,3,1
+2021-wimbledon-1222,2021-wimbledon,Gianluca Mager,Nick Kyrgios,0.3839,0,202,0,3
+2021-wimbledon-1223,2021-wimbledon,Taylor Fritz,Steve Johnson,0.6588,1,376,3,2
+2021-wimbledon-1224,2021-wimbledon,Tennys Sandgren,Alexander Zverev,0.093,0,161,0,3
+2021-wimbledon-1225,2021-wimbledon,Roger Federer,Richard Gasquet,0.8598,1,191,3,0
+2021-wimbledon-1226,2021-wimbledon,Alex Bolt,Cameron Norrie,0.2706,0,151,0,3
+2021-wimbledon-1227,2021-wimbledon,Lorenzo Sonego,Daniel Elahi Galan,0.6952,1,227,3,1
+2021-wimbledon-1228,2021-wimbledon,James Duckworth,Sam Querrey,0.3673,1,240,3,1
+2021-wimbledon-1229,2021-wimbledon,Hubert Hurkacz,Marcos Giron,0.6982,1,176,3,0
+2021-wimbledon-1230,2021-wimbledon,Alexander Bublik,Grigor Dimitrov,0.3095,1,240,3,0
+2021-wimbledon-1231,2021-wimbledon,Marin Cilic,Benjamin Bonzi,0.7606,1,280,3,1
+2021-wimbledon-1232,2021-wimbledon,Carlos Alcaraz,Daniil Medvedev,0.0755,0,146,0,3
+2021-wimbledon-1301,2021-wimbledon,Novak Djokovic,Denis Kudla,0.9838,1,188,3,0
+2021-wimbledon-1302,2021-wimbledon,Cristian Garin,Pedro Martinez,0.7038,1,241,3,1
+2021-wimbledon-1303,2021-wimbledon,Diego Schwartzman,Marton Fucsovics,0.697,0,249,1,3
+2021-wimbledon-1304,2021-wimbledon,Fabio Fognini,Andrey Rublev,0.1712,0,277,1,3
+2021-wimbledon-1305,2021-wimbledon,Frances Tiafoe,Karen Khachanov,0.3409,0,161,0,3
+2021-wimbledon-1306,2021-wimbledon,Daniel Evans,Sebastian Korda,0.5445,0,212,1,3
+2021-wimbledon-1307,2021-wimbledon,Denis Shapovalov,Andy Murray,0.8172,1,171,3,0
+2021-wimbledon-1308,2021-wimbledon,Dominik Koepfer,Roberto Bautista Agut,0.2007,0,199,0,3
+2021-wimbledon-1309,2021-wimbledon,Matteo Berrettini,Aljaz Bedene,0.8373,1,165,3,0
+2021-wimbledon-1310,2021-wimbledon,Ilya Ivashka,Jordan Thompson,0.5456,1,171,3,0
+2021-wimbledon-1312,2021-wimbledon,Taylor Fritz,Alexander Zverev,0.1918,0,261,1,3
+2021-wimbledon-1313,2021-wimbledon,Roger Federer,Cameron Norrie,0.8106,1,246,3,1
+2021-wimbledon-1314,2021-wimbledon,Lorenzo Sonego,James Duckworth,0.6985,1,160,3,0
+2021-wimbledon-1315,2021-wimbledon,Hubert Hurkacz,Alexander Bublik,0.6408,1,148,3,0
+2021-wimbledon-1316,2021-wimbledon,Marin Cilic,Daniil Medvedev,0.1491,0,307,2,3
+2021-wimbledon-1401,2021-wimbledon,Novak Djokovic,Cristian Garin,0.9343,1,152,3,0
+2021-wimbledon-1402,2021-wimbledon,Marton Fucsovics,Andrey Rublev,0.1768,1,236,3,2
+2021-wimbledon-1403,2021-wimbledon,Karen Khachanov,Sebastian Korda,0.587,1,330,3,2
+2021-wimbledon-1404,2021-wimbledon,Denis Shapovalov,Roberto Bautista Agut,0.422,1,183,3,0
+2021-wimbledon-1405,2021-wimbledon,Matteo Berrettini,Ilya Ivashka,0.8355,1,158,3,0
+2021-wimbledon-1406,2021-wimbledon,Felix Auger Aliassime,Alexander Zverev,0.2593,1,321,3,2
+2021-wimbledon-1407,2021-wimbledon,Roger Federer,Lorenzo Sonego,0.7978,1,186,3,0
+2021-wimbledon-1408,2021-wimbledon,Hubert Hurkacz,Daniil Medvedev,0.1463,1,295,3,2
+2021-wimbledon-1501,2021-wimbledon,Novak Djokovic,Marton Fucsovics,0.9545,1,194,3,0
+2021-wimbledon-1502,2021-wimbledon,Karen Khachanov,Denis Shapovalov,0.4146,0,293,2,3
+2021-wimbledon-1503,2021-wimbledon,Matteo Berrettini,Felix Auger Aliassime,0.6894,1,246,3,1
+2021-wimbledon-1504,2021-wimbledon,Roger Federer,Hubert Hurkacz,0.7715,0,181,0,3
+2021-wimbledon-1601,2021-wimbledon,Novak Djokovic,Denis Shapovalov,0.8888,1,220,3,0
+2021-wimbledon-1602,2021-wimbledon,Matteo Berrettini,Hubert Hurkacz,0.7183,1,224,3,1
+2021-wimbledon-1701,2021-wimbledon,Novak Djokovic,Matteo Berrettini,0.8111,1,276,3,1
+2022-usopen-1101,2022-usopen,Daniil Medvedev,Stefan Kozlov,0.967,1,145,3,0
+2022-usopen-1102,2022-usopen,Quentin Halys,Arthur Rinderknech,0.5122,0,267,1,3
+2022-usopen-1104,2022-usopen,Yibing Wu,Nikoloz Basilashvili,0.3966,1,154,3,0
+2022-usopen-1105,2022-usopen,Nick Kyrgios,Thanasi Kokkinakis,0.6939,1,174,3,0
+2022-usopen-1106,2022-usopen,Benjamin Bonzi,Ugo Humbert,0.617,1,304,3,2
+2022-usopen-1108,2022-usopen,J J Wolf,Roberto Bautista Agut,0.1922,1,180,3,0
+2022-usopen-1109,2022-usopen,Pablo Carreno Busta,Dominic Thiem,0.7401,1,251,3,1
+2022-usopen-1110,2022-usopen,Alexander Bublik,Hugo Gaston,0.5916,1,175,3,0
+2022-usopen-1111,2022-usopen,Cristian Garin,Jiri Lehecka,0.5351,1,254,3,1
+2022-usopen-1112,2022-usopen,Filip Krajinovic,Alex De Minaur,0.3565,0,163,0,3
+2022-usopen-1113,2022-usopen,Karen Khachanov,Denis Kudla,0.7265,1,194,3,1
+2022-usopen-1115,2022-usopen,Jack Draper,Emil Ruusuvuori,0.4547,1,151,3,0
+2022-usopen-1117,2022-usopen,Stefanos Tsitsipas,Daniel Elahi Galan,0.8761,0,229,1,3
+2022-usopen-1118,2022-usopen,Lorenzo Sonego,Jordan Thompson,0.6482,0,249,2,3
+2022-usopen-1119,2022-usopen,Yoshihito Nishioka,Alejandro Davidovich Fokina,0.362,0,180,0,3
+2022-usopen-1121,2022-usopen,Francisco Cerundolo,Andy Murray,0.562,0,185,0,3
+2022-usopen-1122,2022-usopen,John Millman,Emilio Nava,0.6428,0,340,2,3
+2022-usopen-1123,2022-usopen,Tomas Martin Etcheverry,Hugo Grenier,0.4597,0,206,1,3
+2022-usopen-1124,2022-usopen,Nicolas Jarry,Matteo Berrettini,0.1917,0,149,0,3
+2022-usopen-1126,2022-usopen,Aljaz Bedene,Pedro Cachin,0.3083,0,321,2,3
+2022-usopen-1128,2022-usopen,Tomas Machac,Botic Van De Zandschulp,0.2633,0,323,2,3
+2022-usopen-1129,2022-usopen,Tommy Paul,Bernabe Zapata Miralles,0.6639,1,262,3,2
+2022-usopen-1130,2022-usopen,Sebastian Korda,Facundo Bagnis,0.684,1,268,3,1
+2022-usopen-1131,2022-usopen,Zhizhen Zhang,Tim Van Rijthoven,0.4038,0,334,2,3
+2022-usopen-1132,2022-usopen,Kyle Edmund,Casper Ruud,0.0497,0,177,0,3
+2022-usopen-1133,2022-usopen,Hubert Hurkacz,Oscar Otte,0.6697,1,169,3,0
+2022-usopen-1134,2022-usopen,Sam Querrey,Ilya Ivashka,0.2809,0,273,1,3
+2022-usopen-1135,2022-usopen,Adrian Mannarino,Gijs Brouwer,0.6507,0,174,0,3
+2022-usopen-1136,2022-usopen,David Goffin,Lorenzo Musetti,0.4904,0,360,2,3
+2022-usopen-1137,2022-usopen,Grigor Dimitrov,Steve Johnson,0.7596,1,150,3,0
+2022-usopen-1138,2022-usopen,Brandon Nakashima,Pavel Kotov,0.6995,1,192,3,0
+2022-usopen-1139,2022-usopen,Pedro Martinez,Christopher Eubanks,0.6209,0,214,0,3
+2022-usopen-1140,2022-usopen,Daniel Altmaier,Jannik Sinner,0.1341,0,248,2,3
+2022-usopen-1141,2022-usopen,Marin Cilic,Maximilian Marterer,0.8572,1,175,3,0
+2022-usopen-1142,2022-usopen,Norbert Gombos,Albert Ramos,0.3507,0,190,0,3
+2022-usopen-1143,2022-usopen,James Duckworth,Christopher Oconnell,0.5383,1,227,3,1
+2022-usopen-1144,2022-usopen,Jiri Vesely,Daniel Evans,0.3888,0,139,0,3
+2022-usopen-1145,2022-usopen,Borna Coric,Enzo Couacaud,0.7477,1,318,3,2
+2022-usopen-1147,2022-usopen,Tallon Griekspoor,Federico Coria,0.5696,0,183,0,3
+2022-usopen-1152,2022-usopen,Peter Gojowczyk,Holger Rune,0.2604,0,218,0,3
+2022-usopen-1153,2022-usopen,Denis Shapovalov,Marc Andrea Huesler,0.7075,1,255,3,2
+2022-usopen-1154,2022-usopen,Jaume Munar,Roberto Carballes Baena,0.6533,0,227,1,3
+2022-usopen-1155,2022-usopen,Fernando Verdasco,Soon Woo Kwon,0.4676,0,244,1,3
+2022-usopen-1156,2022-usopen,Laslo Djere,Andrey Rublev,0.188,0,323,2,3
+2022-usopen-1158,2022-usopen,Alexei Popyrin,Chun Hsin Tseng,0.498,1,226,3,0
+2022-usopen-1159,2022-usopen,Jason Kubler,Mikael Ymer,0.5274,1,250,3,1
+2022-usopen-1160,2022-usopen,Marcos Giron,Frances Tiafoe,0.3443,0,189,0,3
+2022-usopen-1162,2022-usopen,Taro Daniel,Richard Gasquet,0.4568,0,231,1,3
+2022-usopen-1163,2022-usopen,Fabio Fognini,Aslan Karatsev,0.3929,1,293,3,2
+2022-usopen-1164,2022-usopen,Rinky Hijikata,Rafael Nadal,0.0257,0,214,1,3
+2022-usopen-1201,2022-usopen,Daniil Medvedev,Arthur Rinderknech,0.9367,1,189,3,0
+2022-usopen-1202,2022-usopen,Nuno Borges,Yibing Wu,0.5809,0,368,2,3
+2022-usopen-1203,2022-usopen,Nick Kyrgios,Benjamin Bonzi,0.6552,1,274,3,1
+2022-usopen-1204,2022-usopen,Alejandro Tabilo,J J Wolf,0.5663,0,266,1,3
+2022-usopen-1205,2022-usopen,Pablo Carreno Busta,Alexander Bublik,0.7062,1,276,3,1
+2022-usopen-1206,2022-usopen,Cristian Garin,Alex De Minaur,0.3253,0,209,1,3
+2022-usopen-1207,2022-usopen,Karen Khachanov,Thiago Monteiro,0.6098,1,228,3,1
+2022-usopen-1208,2022-usopen,Jack Draper,Felix Auger Aliassime,0.2731,1,180,3,0
+2022-usopen-1209,2022-usopen,Daniel Elahi Galan,Jordan Thompson,0.5227,1,306,3,2
+2022-usopen-1210,2022-usopen,Alejandro Davidovich Fokina,Marton Fucsovics,0.5564,1,350,3,2
+2022-usopen-1211,2022-usopen,Andy Murray,Emilio Nava,0.7621,1,224,3,1
+2022-usopen-1212,2022-usopen,Hugo Grenier,Matteo Berrettini,0.1682,0,259,1,3
+2022-usopen-1214,2022-usopen,Corentin Moutet,Botic Van De Zandschulp,0.2602,1,221,3,1
+2022-usopen-1215,2022-usopen,Tommy Paul,Sebastian Korda,0.5011,1,284,3,2
+2022-usopen-1216,2022-usopen,Tim Van Rijthoven,Casper Ruud,0.1637,0,237,1,3
+2022-usopen-1217,2022-usopen,Hubert Hurkacz,Ilya Ivashka,0.6988,0,263,1,3
+2022-usopen-1218,2022-usopen,Gijs Brouwer,Lorenzo Musetti,0.3088,0,233,1,3
+2022-usopen-1219,2022-usopen,Grigor Dimitrov,Brandon Nakashima,0.6254,0,208,0,3
+2022-usopen-1220,2022-usopen,Christopher Eubanks,Jannik Sinner,0.1417,0,195,0,3
+2022-usopen-1221,2022-usopen,Marin Cilic,Albert Ramos,0.6967,1,207,3,0
+2022-usopen-1222,2022-usopen,James Duckworth,Daniel Evans,0.3006,0,241,1,3
+2022-usopen-1223,2022-usopen,Borna Coric,Jenson Brooksby,0.4971,0,228,0,3
+2022-usopen-1224,2022-usopen,Federico Coria,Carlos Alcaraz,0.1052,0,186,0,3
+2022-usopen-1225,2022-usopen,Cameron Norrie,Joao Sousa,0.7612,1,201,3,0
+2022-usopen-1227,2022-usopen,Denis Shapovalov,Roberto Carballes Baena,0.7474,1,219,3,1
+2022-usopen-1228,2022-usopen,Soon Woo Kwon,Andrey Rublev,0.1436,0,157,0,3
+2022-usopen-1229,2022-usopen,Diego Schwartzman,Alexei Popyrin,0.7797,1,303,3,0
+2022-usopen-1230,2022-usopen,Jason Kubler,Frances Tiafoe,0.338,0,268,0,3
+2022-usopen-1231,2022-usopen,Miomir Kecmanovic,Richard Gasquet,0.6473,0,258,1,3
+2022-usopen-1232,2022-usopen,Fabio Fognini,Rafael Nadal,0.0542,0,186,1,3
+2022-usopen-1301,2022-usopen,Daniil Medvedev,Yibing Wu,0.972,1,180,3,0
+2022-usopen-1302,2022-usopen,Nick Kyrgios,J J Wolf,0.7567,1,166,3,0
+2022-usopen-1303,2022-usopen,Pablo Carreno Busta,Alex De Minaur,0.5617,1,240,3,1
+2022-usopen-1305,2022-usopen,Daniel Elahi Galan,Alejandro Davidovich Fokina,0.3756,0,277,1,3
+2022-usopen-1306,2022-usopen,Andy Murray,Matteo Berrettini,0.3095,0,253,1,3
+2022-usopen-1307,2022-usopen,Pedro Cachin,Corentin Moutet,0.5879,0,254,1,3
+2022-usopen-1308,2022-usopen,Tommy Paul,Casper Ruud,0.2475,0,347,2,3
+2022-usopen-1309,2022-usopen,Ilya Ivashka,Lorenzo Musetti,0.5023,1,214,3,1
+2022-usopen-1310,2022-usopen,Brandon Nakashima,Jannik Sinner,0.2923,0,234,1,3
+2022-usopen-1311,2022-usopen,Marin Cilic,Daniel Evans,0.6225,1,282,3,1
+2022-usopen-1312,2022-usopen,Jenson Brooksby,Carlos Alcaraz,0.1931,0,167,0,3
+2022-usopen-1313,2022-usopen,Cameron Norrie,Holger Rune,0.6724,1,184,3,0
+2022-usopen-1314,2022-usopen,Denis Shapovalov,Andrey Rublev,0.3188,0,367,2,3
+2022-usopen-1315,2022-usopen,Diego Schwartzman,Frances Tiafoe,0.6193,0,219,0,3
+2022-usopen-1316,2022-usopen,Richard Gasquet,Rafael Nadal,0.0541,0,171,0,3
+2022-usopen-1401,2022-usopen,Daniil Medvedev,Nick Kyrgios,0.8232,0,247,1,3
+2022-usopen-1402,2022-usopen,Pablo Carreno Busta,Karen Khachanov,0.6111,0,261,2,3
+2022-usopen-1403,2022-usopen,Alejandro Davidovich Fokina,Matteo Berrettini,0.2914,0,281,2,3
+2022-usopen-1404,2022-usopen,Corentin Moutet,Casper Ruud,0.1245,0,238,1,3
+2022-usopen-1405,2022-usopen,Ilya Ivashka,Jannik Sinner,0.2596,0,300,2,3
+2022-usopen-1406,2022-usopen,Marin Cilic,Carlos Alcaraz,0.3152,0,285,2,3
+2022-usopen-1407,2022-usopen,Cameron Norrie,Andrey Rublev,0.415,0,176,0,3
+2022-usopen-1408,2022-usopen,Frances Tiafoe,Rafael Nadal,0.1084,1,230,3,1
+2022-usopen-1501,2022-usopen,Nick Kyrgios,Karen Khachanov,0.5944,0,326,2,3
+2022-usopen-1502,2022-usopen,Matteo Berrettini,Casper Ruud,0.4084,0,195,0,3
+2022-usopen-1503,2022-usopen,Jannik Sinner,Carlos Alcaraz,0.3685,0,382,2,3
+2022-usopen-1601,2022-usopen,Karen Khachanov,Casper Ruud,0.2694,0,232,1,3
+2022-usopen-1602,2022-usopen,Carlos Alcaraz,Frances Tiafoe,0.8051,1,313,3,2
+2022-usopen-1701,2022-usopen,Casper Ruud,Carlos Alcaraz,0.4311,0,249,1,3
+2022-wimbledon-1101,2022-wimbledon,Novak Djokovic,Soon Woo Kwon,0.9567,1,206,3,1
+2022-wimbledon-1102,2022-wimbledon,Thanasi Kokkinakis,Kamil Majchrzak,0.5467,1,213,3,0
+2022-wimbledon-1103,2022-wimbledon,Alejandro Tabilo,Laslo Djere,0.4943,1,322,3,2
+2022-wimbledon-1104,2022-wimbledon,John Millman,Miomir Kecmanovic,0.311,0,223,1,3
+2022-wimbledon-1105,2022-wimbledon,Nikoloz Basilashvili,Lukas Rosol,0.7154,1,312,3,2
+2022-wimbledon-1106,2022-wimbledon,Benoit Paire,Quentin Halys,0.3904,0,218,1,3
+2022-wimbledon-1107,2022-wimbledon,Tim Van Rijthoven,Federico Delbonis,0.5319,1,156,3,0
+2022-wimbledon-1108,2022-wimbledon,Carlos Taberner,Reilly Opelka,0.3132,0,210,0,3
+2022-wimbledon-1109,2022-wimbledon,Jannik Sinner,Stan Wawrinka,0.8602,1,248,3,1
+2022-wimbledon-1110,2022-wimbledon,Daniel Altmaier,Mikael Ymer,0.5145,0,222,0,3
+2022-wimbledon-1111,2022-wimbledon,Andy Murray,James Duckworth,0.6358,1,222,3,1
+2022-wimbledon-1112,2022-wimbledon,Enzo Couacaud,John Isner,0.2353,0,325,2,3
+2022-wimbledon-1113,2022-wimbledon,Oscar Otte,Peter Gojowczyk,0.7202,1,144,3,0
+2022-wimbledon-1114,2022-wimbledon,Jay Clarke,Christian Harrison,0.5458,0,211,0,3
+2022-wimbledon-1115,2022-wimbledon,Tallon Griekspoor,Fabio Fognini,0.536,1,233,3,1
+2022-wimbledon-1116,2022-wimbledon,Jan Lennard Struff,Carlos Alcaraz,0.1099,0,380,2,3
+2022-wimbledon-1117,2022-wimbledon,Casper Ruud,Albert Ramos,0.8017,1,237,3,0
+2022-wimbledon-1118,2022-wimbledon,Tomas Martin Etcheverry,Ugo Humbert,0.4618,0,296,2,3
+2022-wimbledon-1119,2022-wimbledon,David Goffin,Radu Albot,0.6427,1,193,3,0
+2022-wimbledon-1120,2022-wimbledon,Taro Daniel,Sebastian Baez,0.2965,0,205,0,3
+2022-wimbledon-1121,2022-wimbledon,Frances Tiafoe,Andrea Vavassori,0.775,1,174,3,0
+2022-wimbledon-1122,2022-wimbledon,Maximilian Marterer,Aljaz Bedene,0.4515,1,268,3,1
+2022-wimbledon-1123,2022-wimbledon,Alexander Bublik,Marton Fucsovics,0.4524,1,155,3,0
+2022-wimbledon-1125,2022-wimbledon,Cameron Norrie,Pablo Andujar,0.8229,1,179,3,0
+2022-wimbledon-1126,2022-wimbledon,Thiago Monteiro,Jaume Munar,0.4956,0,172,0,3
+2022-wimbledon-1129,2022-wimbledon,Tommy Paul,Fernando Verdasco,0.6508,1,169,3,0
+2022-wimbledon-1130,2022-wimbledon,Adrian Mannarino,Max Purcell,0.6512,1,345,3,2
+2022-wimbledon-1131,2022-wimbledon,Federico Coria,Jiri Vesely,0.4766,0,178,0,3
+2022-wimbledon-1132,2022-wimbledon,Alejandro Davidovich Fokina,Hubert Hurkacz,0.2962,1,334,3,2
+2022-wimbledon-1133,2022-wimbledon,Elias Ymer,Cristian Garin,0.3925,0,186,0,3
+2022-wimbledon-1134,2022-wimbledon,Marc Andrea Huesler,Hugo Grenier,0.5446,0,323,2,3
+2022-wimbledon-1135,2022-wimbledon,Zdenek Kolar,Benjamin Bonzi,0.3418,0,150,0,3
+2022-wimbledon-1136,2022-wimbledon,Mikhail Kukushkin,Jenson Brooksby,0.2052,0,154,0,3
+2022-wimbledon-1137,2022-wimbledon,Alex De Minaur,Hugo Dellien,0.6929,1,177,3,0
+2022-wimbledon-1138,2022-wimbledon,Zizou Bergs,Jack Draper,0.4288,0,203,0,3
+2022-wimbledon-1139,2022-wimbledon,Liam Broady,Lukas Klein,0.5718,1,322,3,2
+2022-wimbledon-1140,2022-wimbledon,Stefan Kozlov,Diego Schwartzman,0.1895,0,179,0,3
+2022-wimbledon-1141,2022-wimbledon,Denis Shapovalov,Arthur Rinderknech,0.6759,1,303,3,2
+2022-wimbledon-1142,2022-wimbledon,Brandon Nakashima,Nicola Kuhn,0.7922,1,235,3,1
+2022-wimbledon-1143,2022-wimbledon,Daniel Elahi Galan,Dominik Koepfer,0.551,1,204,3,0
+2022-wimbledon-1144,2022-wimbledon,Attila Balazs,Roberto Bautista Agut,0.0863,0,152,0,3
+2022-wimbledon-1145,2022-wimbledon,Filip Krajinovic,Jiri Lehecka,0.6478,1,348,3,2
+2022-wimbledon-1146,2022-wimbledon,Paul Jubb,Nick Kyrgios,0.204,0,318,2,3
+2022-wimbledon-1147,2022-wimbledon,Roberto Carballes Baena,Jordan Thompson,0.4506,0,152,0,3
+2022-wimbledon-1149,2022-wimbledon,Felix Auger Aliassime,Maxime Cressy,0.7108,0,312,1,3
+2022-wimbledon-1150,2022-wimbledon,Bernabe Zapata Miralles,Jack Sock,0.5039,0,205,0,3
+2022-wimbledon-1151,2022-wimbledon,Dennis Novak,Facundo Bagnis,0.4225,1,268,3,1
+2022-wimbledon-1152,2022-wimbledon,Jason Kubler,Daniel Evans,0.3085,1,153,3,0
+2022-wimbledon-1153,2022-wimbledon,Holger Rune,Marcos Giron,0.7133,0,205,0,3
+2022-wimbledon-1154,2022-wimbledon,Pedro Martinez,Alex Molcan,0.4364,0,269,1,3
+2022-wimbledon-1155,2022-wimbledon,Alastair Gray,Chun Hsin Tseng,0.337,1,219,3,0
+2022-wimbledon-1156,2022-wimbledon,Lorenzo Musetti,Taylor Fritz,0.265,0,165,0,3
+2022-wimbledon-1157,2022-wimbledon,Nuno Borges,Mackenzie Mcdonald,0.3801,0,210,0,3
+2022-wimbledon-1158,2022-wimbledon,Joao Sousa,Richard Gasquet,0.5185,0,298,2,3
+2022-wimbledon-1159,2022-wimbledon,Emil Ruusuvuori,Yoshihito Nishioka,0.749,1,239,3,1
+2022-wimbledon-1160,2022-wimbledon,Feliciano Lopez,Botic Van De Zandschulp,0.1646,0,143,0,3
+2022-wimbledon-1161,2022-wimbledon,Lorenzo Sonego,Denis Kudla,0.6868,1,328,3,2
+2022-wimbledon-1162,2022-wimbledon,Alexei Popyrin,Hugo Gaston,0.48,0,315,2,3
+2022-wimbledon-1163,2022-wimbledon,Sam Querrey,Ricardas Berankis,0.4835,0,173,0,3
+2022-wimbledon-1164,2022-wimbledon,Francisco Cerundolo,Rafael Nadal,0.0979,0,257,1,3
+2022-wimbledon-1201,2022-wimbledon,Novak Djokovic,Thanasi Kokkinakis,0.9334,1,160,3,0
+2022-wimbledon-1202,2022-wimbledon,Alejandro Tabilo,Miomir Kecmanovic,0.3604,0,284,1,3
+2022-wimbledon-1203,2022-wimbledon,Nikoloz Basilashvili,Quentin Halys,0.509,1,251,3,1
+2022-wimbledon-1204,2022-wimbledon,Tim Van Rijthoven,Reilly Opelka,0.3535,1,294,3,1
+2022-wimbledon-1205,2022-wimbledon,Jannik Sinner,Mikael Ymer,0.8477,1,246,3,1
+2022-wimbledon-1206,2022-wimbledon,Andy Murray,John Isner,0.4528,0,256,1,3
+2022-wimbledon-1208,2022-wimbledon,Tallon Griekspoor,Carlos Alcaraz,0.1526,0,185,0,3
+2022-wimbledon-1209,2022-wimbledon,Casper Ruud,Ugo Humbert,0.8577,0,239,1,3
+2022-wimbledon-1210,2022-wimbledon,David Goffin,Sebastian Baez,0.4151,1,157,3,0
+2022-wimbledon-1211,2022-wimbledon,Frances Tiafoe,Maximilian Marterer,0.7412,1,159,3,0
+2022-wimbledon-1212,2022-wimbledon,Alexander Bublik,Dusan Lajovic,0.5486,1,196,3,0
+2022-wimbledon-1213,2022-wimbledon,Cameron Norrie,Jaume Munar,0.7262,1,264,3,2
+2022-wimbledon-1215,2022-wimbledon,Tommy Paul,Adrian Mannarino,0.6236,1,180,3,0
+2022-wimbledon-1216,2022-wimbledon,Jiri Vesely,Alejandro Davidovich Fokina,0.4349,1,357,3,2
+2022-wimbledon-1217,2022-wimbledon,Cristian Garin,Hugo Grenier,0.6738,1,139,3,0
+2022-wimbledon-1218,2022-wimbledon,Benjamin Bonzi,Jenson Brooksby,0.4257,0,220,0,3
+2022-wimbledon-1219,2022-wimbledon,Alex De Minaur,Jack Draper,0.6831,1,243,3,1
+2022-wimbledon-1220,2022-wimbledon,Liam Broady,Diego Schwartzman,0.1589,1,296,3,2
+2022-wimbledon-1221,2022-wimbledon,Denis Shapovalov,Brandon Nakashima,0.6011,0,201,1,3
+2022-wimbledon-1223,2022-wimbledon,Filip Krajinovic,Nick Kyrgios,0.4518,0,144,0,3
+2022-wimbledon-1224,2022-wimbledon,Jordan Thompson,Stefanos Tsitsipas,0.12,0,177,0,3
+2022-wimbledon-1225,2022-wimbledon,Maxime Cressy,Jack Sock,0.6184,0,257,1,3
+2022-wimbledon-1226,2022-wimbledon,Dennis Novak,Jason Kubler,0.4136,0,166,0,3
+2022-wimbledon-1227,2022-wimbledon,Marcos Giron,Alex Molcan,0.349,0,166,0,3
+2022-wimbledon-1228,2022-wimbledon,Alastair Gray,Taylor Fritz,0.1199,0,188,0,3
+2022-wimbledon-1229,2022-wimbledon,Mackenzie Mcdonald,Richard Gasquet,0.5479,0,261,1,3
+2022-wimbledon-1230,2022-wimbledon,Emil Ruusuvuori,Botic Van De Zandschulp,0.4618,0,216,1,3
+2022-wimbledon-1231,2022-wimbledon,Lorenzo Sonego,Hugo Gaston,0.6346,1,215,3,0
+2022-wimbledon-1232,2022-wimbledon,Ricardas Berankis,Rafael Nadal,0.0426,0,246,1,3
+2022-wimbledon-1301,2022-wimbledon,Novak Djokovic,Miomir Kecmanovic,0.888,1,161,3,0
+2022-wimbledon-1302,2022-wimbledon,Nikoloz Basilashvili,Tim Van Rijthoven,0.5162,0,170,0,3
+2022-wimbledon-1304,2022-wimbledon,Oscar Otte,Carlos Alcaraz,0.2184,0,156,0,3
+2022-wimbledon-1305,2022-wimbledon,Ugo Humbert,David Goffin,0.4129,0,256,1,3
+2022-wimbledon-1306,2022-wimbledon,Frances Tiafoe,Alexander Bublik,0.5626,1,290,3,1
+2022-wimbledon-1307,2022-wimbledon,Cameron Norrie,Steve Johnson,0.7831,1,171,3,0
+2022-wimbledon-1308,2022-wimbledon,Tommy Paul,Jiri Vesely,0.5766,1,150,3,0
+2022-wimbledon-1309,2022-wimbledon,Cristian Garin,Jenson Brooksby,0.4156,1,217,3,1
+2022-wimbledon-1310,2022-wimbledon,Alex De Minaur,Liam Broady,0.7555,1,196,3,0
+2022-wimbledon-1311,2022-wimbledon,Brandon Nakashima,Daniel Elahi Galan,0.6536,1,168,3,0
+2022-wimbledon-1312,2022-wimbledon,Nick Kyrgios,Stefanos Tsitsipas,0.2398,1,299,3,1
+2022-wimbledon-1313,2022-wimbledon,Jack Sock,Jason Kubler,0.5216,0,324,2,3
+2022-wimbledon-1314,2022-wimbledon,Alex Molcan,Taylor Fritz,0.3676,0,168,0,3
+2022-wimbledon-1315,2022-wimbledon,Richard Gasquet,Botic Van De Zandschulp,0.315,0,248,1,3
+2022-wimbledon-1316,2022-wimbledon,Lorenzo Sonego,Rafael Nadal,0.1047,0,134,0,3
+2022-wimbledon-1401,2022-wimbledon,Novak Djokovic,Tim Van Rijthoven,0.9501,1,221,3,1
+2022-wimbledon-1402,2022-wimbledon,Jannik Sinner,Carlos Alcaraz,0.3891,1,264,3,1
+2022-wimbledon-1403,2022-wimbledon,David Goffin,Frances Tiafoe,0.4663,1,403,3,2
+2022-wimbledon-1404,2022-wimbledon,Cameron Norrie,Tommy Paul,0.6802,1,214,3,0
+2022-wimbledon-1405,2022-wimbledon,Cristian Garin,Alex De Minaur,0.4145,1,365,3,2
+2022-wimbledon-1406,2022-wimbledon,Brandon Nakashima,Nick Kyrgios,0.459,0,289,2,3
+2022-wimbledon-1407,2022-wimbledon,Jason Kubler,Taylor Fritz,0.2184,0,165,0,3
+2022-wimbledon-1408,2022-wimbledon,Botic Van De Zandschulp,Rafael Nadal,0.1369,0,189,0,3
+2022-wimbledon-1501,2022-wimbledon,Novak Djokovic,Jannik Sinner,0.7915,1,262,3,2
+2022-wimbledon-1502,2022-wimbledon,David Goffin,Cameron Norrie,0.2886,0,296,2,3
+2022-wimbledon-1503,2022-wimbledon,Cristian Garin,Nick Kyrgios,0.4186,0,202,0,3
+2022-wimbledon-1504,2022-wimbledon,Taylor Fritz,Rafael Nadal,0.1753,0,336,2,3
+2022-wimbledon-1601,2022-wimbledon,Novak Djokovic,Cameron Norrie,0.8242,1,202,3,1
+2022-wimbledon-1701,2022-wimbledon,Novak Djokovic,Nick Kyrgios,0.89,1,244,3,1
+2023-usopen-1102,2023-usopen,Lloyd Harris,Guido Pella,0.5644,1,186,3,0
+2023-usopen-1104,2023-usopen,Daniel Elahi Galan,Daniel Evans,0.3375,0,193,0,3
+2023-usopen-1107,2023-usopen,Thanasi Kokkinakis,Yu Hsiou Hsu,0.6914,0,232,1,3
+2023-usopen-1108,2023-usopen,Alexander Shevchenko,Cameron Norrie,0.2101,0,146,0,3
+2023-usopen-1109,2023-usopen,Alexander Zverev,Aleksandar Vukic,0.7754,1,187,3,0
+2023-usopen-1110,2023-usopen,Daniel Altmaier,Constant Lestienne,0.5978,1,259,3,1
+2023-usopen-1111,2023-usopen,Andy Murray,Corentin Moutet,0.6434,1,198,3,0
+2023-usopen-1112,2023-usopen,Alex Molcan,Grigor Dimitrov,0.2161,0,366,2,3
+2023-usopen-1113,2023-usopen,Tomas Martin Etcheverry,Otto Virtanen,0.7101,1,350,3,2
+2023-usopen-1114,2023-usopen,Stan Wawrinka,Yoshihito Nishioka,0.5832,1,197,3,0
+2023-usopen-1116,2023-usopen,Yannick Hanfmann,Jannik Sinner,0.2048,0,174,0,3
+2023-usopen-1117,2023-usopen,Daniil Medvedev,Attila Balazs,0.9884,1,117,3,0
+2023-usopen-1119,2023-usopen,James Duckworth,Felipe Meligeni Alves,0.5051,0,217,0,3
+2023-usopen-1120,2023-usopen,Sebastian Baez,Borna Coric,0.5087,1,200,3,0
+2023-usopen-1121,2023-usopen,Nicolas Jarry,Luca Van Assche,0.7037,1,259,3,1
+2023-usopen-1122,2023-usopen,Albert Ramos,Alex Michelsen,0.5291,0,173,0,3
+2023-usopen-1123,2023-usopen,Yibing Wu,Dusan Lajovic,0.4417,1,283,3,2
+2023-usopen-1124,2023-usopen,Timofey Skatov,Alex De Minaur,0.1924,0,210,1,3
+2023-usopen-1125,2023-usopen,Karen Khachanov,Michael Mmoh,0.7536,0,167,0,3
+2023-usopen-1126,2023-usopen,Facundo Diaz Acosta,John Isner,0.5108,0,196,0,3
+2023-usopen-1127,2023-usopen,Radu Albot,Jack Draper,0.4,0,164,0,3
+2023-usopen-1128,2023-usopen,Marc Andrea Huesler,Hubert Hurkacz,0.2514,0,288,2,3
+2023-usopen-1130,2023-usopen,Diego Schwartzman,Arthur Rinderknech,0.5089,0,162,0,3
+2023-usopen-1131,2023-usopen,Taro Daniel,Gael Monfils,0.4182,0,254,1,3
+2023-usopen-1132,2023-usopen,Arthur Cazaux,Andrey Rublev,0.1412,0,210,0,3
+2023-usopen-1133,2023-usopen,Casper Ruud,Emilio Nava,0.8986,1,266,3,1
+2023-usopen-1134,2023-usopen,J J Wolf,Zhizhen Zhang,0.5997,0,362,2,3
+2023-usopen-1135,2023-usopen,Rinky Hijikata,Pavel Kotov,0.5101,1,307,3,1
+2023-usopen-1136,2023-usopen,Marton Fucsovics,Sebastian Korda,0.417,1,347,3,2
+2023-usopen-1137,2023-usopen,Adrian Mannarino,Yosuke Watanuki,0.6002,1,291,3,1
+2023-usopen-1138,2023-usopen,Richard Gasquet,Fabian Marozsan,0.5088,0,305,2,3
+2023-usopen-1139,2023-usopen,Sebastian Ofner,Nuno Borges,0.5667,1,289,3,1
+2023-usopen-1140,2023-usopen,Learner Tien,Frances Tiafoe,0.0997,0,196,0,3
+2023-usopen-1141,2023-usopen,Tommy Paul,Stefano Travaglia,0.834,1,203,3,1
+2023-usopen-1142,2023-usopen,Roman Safiullin,Marco Cecchinato,0.6734,1,132,3,0
+2023-usopen-1143,2023-usopen,Ilya Ivashka,Juan Manuel Cerundolo,0.5928,0,300,2,3
+2023-usopen-1144,2023-usopen,Marcos Giron,Alejandro Davidovich Fokina,0.4069,0,163,0,3
+2023-usopen-1145,2023-usopen,Alexander Bublik,Dominic Thiem,0.552,0,168,0,3
+2023-usopen-1146,2023-usopen,Pedro Cachin,Ben Shelton,0.4865,0,186,1,3
+2023-usopen-1147,2023-usopen,Aslan Karatsev,Jiri Lehecka,0.4341,1,163,3,0
+2023-usopen-1148,2023-usopen,Roberto Carballes Baena,Holger Rune,0.1875,1,209,3,1
+2023-usopen-1149,2023-usopen,Stefanos Tsitsipas,Milos Raonic,0.8634,1,160,3,0
+2023-usopen-1150,2023-usopen,Dominic Stricker,Alexei Popyrin,0.4117,1,240,3,1
+2023-usopen-1151,2023-usopen,Quentin Halys,Benjamin Bonzi,0.5485,0,263,1,3
+2023-usopen-1152,2023-usopen,Soon Woo Kwon,Christopher Eubanks,0.4229,0,221,1,3
+2023-usopen-1155,2023-usopen,Miomir Kecmanovic,Juan Pablo Varillas,0.5403,0,269,1,3
+2023-usopen-1156,2023-usopen,Steve Johnson,Taylor Fritz,0.1398,0,120,0,3
+2023-usopen-1157,2023-usopen,Felix Auger Aliassime,Mackenzie Mcdonald,0.643,0,278,1,3
+2023-usopen-1158,2023-usopen,Hugo Dellien,Borna Gojo,0.3848,0,149,0,3
+2023-usopen-1159,2023-usopen,Jiri Vesely,Enzo Couacaud,0.4476,1,264,3,2
+2023-usopen-1160,2023-usopen,Zachary Svajda,Francisco Cerundolo,0.2036,0,264,1,3
+2023-usopen-1161,2023-usopen,Laslo Djere,Brandon Nakashima,0.4495,1,191,3,0
+2023-usopen-1162,2023-usopen,Sho Shimabukuro,Hugo Gaston,0.4792,0,167,0,3
+2023-usopen-1163,2023-usopen,Bernabe Zapata Miralles,Ethan Quinn,0.6808,1,186,3,0
+2023-usopen-1164,2023-usopen,Alexandre Muller,Novak Djokovic,0.0368,0,128,0,3
+2023-usopen-1201,2023-usopen,Carlos Alcaraz,Lloyd Harris,0.9472,1,196,3,0
+2023-usopen-1202,2023-usopen,Botic Van De Zandschulp,Daniel Evans,0.4166,0,200,1,3
+2023-usopen-1203,2023-usopen,Arthur Fils,Matteo Arnaldi,0.5677,0,339,2,3
+2023-usopen-1204,2023-usopen,Yu Hsiou Hsu,Cameron Norrie,0.1425,0,209,0,3
+2023-usopen-1205,2023-usopen,Alexander Zverev,Daniel Altmaier,0.8296,1,267,3,1
+2023-usopen-1206,2023-usopen,Andy Murray,Grigor Dimitrov,0.3615,0,186,0,3
+2023-usopen-1207,2023-usopen,Tomas Martin Etcheverry,Stan Wawrinka,0.5332,0,279,1,3
+2023-usopen-1208,2023-usopen,Lorenzo Sonego,Jannik Sinner,0.1925,0,155,0,3
+2023-usopen-1209,2023-usopen,Daniil Medvedev,Christopher Oconnell,0.8996,1,241,3,1
+2023-usopen-1211,2023-usopen,Nicolas Jarry,Alex Michelsen,0.7144,1,219,3,1
+2023-usopen-1212,2023-usopen,Yibing Wu,Alex De Minaur,0.2165,0,140,0,3
+2023-usopen-1213,2023-usopen,Michael Mmoh,John Isner,0.4935,1,322,3,2
+2023-usopen-1214,2023-usopen,Jack Draper,Hubert Hurkacz,0.2953,1,190,3,0
+2023-usopen-1216,2023-usopen,Gael Monfils,Andrey Rublev,0.2055,0,208,1,3
+2023-usopen-1217,2023-usopen,Casper Ruud,Zhizhen Zhang,0.8121,0,264,2,3
+2023-usopen-1218,2023-usopen,Rinky Hijikata,Marton Fucsovics,0.3702,1,151,3,0
+2023-usopen-1220,2023-usopen,Sebastian Ofner,Frances Tiafoe,0.3139,0,139,0,3
+2023-usopen-1221,2023-usopen,Tommy Paul,Roman Safiullin,0.6342,1,259,3,2
+2023-usopen-1222,2023-usopen,Juan Manuel Cerundolo,Alejandro Davidovich Fokina,0.2789,0,155,0,3
+2023-usopen-1224,2023-usopen,Aslan Karatsev,Roberto Carballes Baena,0.5559,1,253,3,1
+2023-usopen-1225,2023-usopen,Stefanos Tsitsipas,Dominic Stricker,0.8502,0,368,2,3
+2023-usopen-1226,2023-usopen,Benjamin Bonzi,Christopher Eubanks,0.4364,1,254,3,1
+2023-usopen-1228,2023-usopen,Juan Pablo Varillas,Taylor Fritz,0.2204,0,138,0,3
+2023-usopen-1229,2023-usopen,Mackenzie Mcdonald,Borna Gojo,0.6317,0,177,0,3
+2023-usopen-1230,2023-usopen,Jiri Vesely,Francisco Cerundolo,0.1929,1,329,3,2
+2023-usopen-1231,2023-usopen,Laslo Djere,Hugo Gaston,0.6507,1,148,3,0
+2023-usopen-1232,2023-usopen,Bernabe Zapata Miralles,Novak Djokovic,0.0328,0,152,0,3
+2023-usopen-1301,2023-usopen,Carlos Alcaraz,Daniel Evans,0.867,1,238,3,1
+2023-usopen-1302,2023-usopen,Matteo Arnaldi,Cameron Norrie,0.2736,1,169,3,0
+2023-usopen-1303,2023-usopen,Alexander Zverev,Grigor Dimitrov,0.5861,1,256,3,1
+2023-usopen-1304,2023-usopen,Stan Wawrinka,Jannik Sinner,0.178,0,231,1,3
+2023-usopen-1305,2023-usopen,Daniil Medvedev,Sebastian Baez,0.833,1,206,3,0
+2023-usopen-1306,2023-usopen,Nicolas Jarry,Alex De Minaur,0.4282,0,140,0,3
+2023-usopen-1307,2023-usopen,Michael Mmoh,Jack Draper,0.4493,0,226,1,3
+2023-usopen-1308,2023-usopen,Arthur Rinderknech,Andrey Rublev,0.19,0,223,1,3
+2023-usopen-1309,2023-usopen,Zhizhen Zhang,Rinky Hijikata,0.5526,0,253,1,3
+2023-usopen-1310,2023-usopen,Adrian Mannarino,Frances Tiafoe,0.3794,0,245,1,3
+2023-usopen-1311,2023-usopen,Tommy Paul,Alejandro Davidovich Fokina,0.5937,1,198,3,1
+2023-usopen-1312,2023-usopen,Ben Shelton,Aslan Karatsev,0.5166,1,191,3,1
+2023-usopen-1313,2023-usopen,Dominic Stricker,Benjamin Bonzi,0.4587,1,303,3,2
+2023-usopen-1315,2023-usopen,Borna Gojo,Jiri Vesely,0.6393,1,163,3,0
+2023-usopen-1316,2023-usopen,Laslo Djere,Novak Djokovic,0.0632,0,270,2,3
+2023-usopen-1401,2023-usopen,Carlos Alcaraz,Matteo Arnaldi,0.9237,1,164,3,0
+2023-usopen-1402,2023-usopen,Alexander Zverev,Jannik Sinner,0.409,1,322,3,2
+2023-usopen-1403,2023-usopen,Daniil Medvedev,Alex De Minaur,0.7419,1,199,3,1
+2023-usopen-1404,2023-usopen,Jack Draper,Andrey Rublev,0.205,0,224,1,3
+2023-usopen-1405,2023-usopen,Rinky Hijikata,Frances Tiafoe,0.2593,0,154,0,3
+2023-usopen-1406,2023-usopen,Tommy Paul,Ben Shelton,0.6785,0,231,1,3
+2023-usopen-1407,2023-usopen,Dominic Stricker,Taylor Fritz,0.1775,0,190,0,3
+2023-usopen-1408,2023-usopen,Borna Gojo,Novak Djokovic,0.0406,0,190,0,3
+2023-usopen-1501,2023-usopen,Carlos Alcaraz,Alexander Zverev,0.7158,1,174,3,0
+2023-usopen-1502,2023-usopen,Daniil Medvedev,Andrey Rublev,0.6556,1,198,3,0
+2023-usopen-1503,2023-usopen,Frances Tiafoe,Ben Shelton,0.664,0,230,1,3
+2023-usopen-1504,2023-usopen,Taylor Fritz,Novak Djokovic,0.2043,0,183,0,3
+2023-usopen-1601,2023-usopen,Carlos Alcaraz,Daniil Medvedev,0.5653,0,262,1,3
+2023-usopen-1602,2023-usopen,Ben Shelton,Novak Djokovic,0.0587,0,201,0,3
+2023-usopen-1701,2023-usopen,Daniil Medvedev,Novak Djokovic,0.3486,0,215,0,3
+2023-wimbledon-1101,2023-wimbledon,Carlos Alcaraz,Jeremy Chardy,0.9855,1,167,3,0
+2023-wimbledon-1102,2023-wimbledon,Alexandre Muller,Arthur Rinderknech,0.5276,1,248,3,1
+2023-wimbledon-1103,2023-wimbledon,Jason Kubler,Ugo Humbert,0.4271,1,292,3,2
+2023-wimbledon-1104,2023-wimbledon,Marco Cecchinato,Nicolas Jarry,0.2889,0,219,1,3
+2023-wimbledon-1105,2023-wimbledon,Alexander Zverev,Gijs Brouwer,0.8399,1,220,3,0
+2023-wimbledon-1106,2023-wimbledon,Marc Andrea Huesler,Yosuke Watanuki,0.5231,0,367,2,3
+2023-wimbledon-1107,2023-wimbledon,Matteo Berrettini,Lorenzo Sonego,0.6155,1,251,3,1
+2023-wimbledon-1108,2023-wimbledon,Kimmer Coppejans,Alex De Minaur,0.1762,0,308,1,3
+2023-wimbledon-1109,2023-wimbledon,Frances Tiafoe,Yibing Wu,0.7236,1,225,3,0
+2023-wimbledon-1110,2023-wimbledon,Dominic Stricker,Alexei Popyrin,0.486,1,302,3,2
+2023-wimbledon-1111,2023-wimbledon,Ilya Ivashka,Federico Coria,0.5594,1,212,3,1
+2023-wimbledon-1112,2023-wimbledon,Sho Shimabukuro,Grigor Dimitrov,0.1912,0,138,0,3
+2023-wimbledon-1113,2023-wimbledon,Alejandro Davidovich Fokina,Arthur Fils,0.5421,1,178,3,0
+2023-wimbledon-1114,2023-wimbledon,Zhizhen Zhang,Botic Van De Zandschulp,0.4308,0,335,2,3
+2023-wimbledon-1115,2023-wimbledon,Matteo Arnaldi,Roberto Carballes Baena,0.5068,0,243,1,3
+2023-wimbledon-1118,2023-wimbledon,Adrian Mannarino,Alexander Shevchenko,0.6263,1,157,3,0
+2023-wimbledon-1119,2023-wimbledon,Marcos Giron,Hugo Dellien,0.6729,1,207,3,0
+2023-wimbledon-1120,2023-wimbledon,Marton Fucsovics,Tallon Griekspoor,0.4787,1,174,3,0
+2023-wimbledon-1121,2023-wimbledon,Francisco Cerundolo,Nuno Borges,0.7192,1,292,3,1
+2023-wimbledon-1122,2023-wimbledon,Jiri Lehecka,Sebastian Ofner,0.5443,1,190,3,0
+2023-wimbledon-1123,2023-wimbledon,Milos Raonic,Dennis Novak,0.4323,1,248,3,1
+2023-wimbledon-1124,2023-wimbledon,Shintaro Mochizuki,Tommy Paul,0.1668,0,172,0,3
+2023-wimbledon-1125,2023-wimbledon,Cameron Norrie,Tomas Machac,0.8047,1,254,3,1
+2023-wimbledon-1126,2023-wimbledon,Christopher Eubanks,Thiago Monteiro,0.5583,1,229,3,1
+2023-wimbledon-1127,2023-wimbledon,Christopher Oconnell,Hamad Medjedovic,0.6381,1,253,3,1
+2023-wimbledon-1128,2023-wimbledon,Jiri Vesely,Sebastian Korda,0.1698,1,260,3,1
+2023-wimbledon-1129,2023-wimbledon,Ben Shelton,Taro Daniel,0.6014,1,280,3,2
+2023-wimbledon-1130,2023-wimbledon,Maxime Cressy,Laslo Djere,0.4873,0,324,1,3
+2023-wimbledon-1131,2023-wimbledon,Ryan Peniston,Andy Murray,0.2474,0,144,0,3
+2023-wimbledon-1132,2023-wimbledon,Dominic Thiem,Stefanos Tsitsipas,0.1739,0,331,2,3
+2023-wimbledon-1133,2023-wimbledon,Jannik Sinner,Juan Manuel Cerundolo,0.8982,1,145,3,0
+2023-wimbledon-1134,2023-wimbledon,Miomir Kecmanovic,Diego Schwartzman,0.5611,0,193,0,3
+2023-wimbledon-1135,2023-wimbledon,Aleksandar Vukic,Daniel Altmaier,0.568,1,244,3,1
+2023-wimbledon-1136,2023-wimbledon,Quentin Halys,Daniel Evans,0.4056,1,244,3,1
+2023-wimbledon-1137,2023-wimbledon,Yoshihito Nishioka,Daniel Elahi Galan,0.5949,0,164,0,3
+2023-wimbledon-1138,2023-wimbledon,Dominik Koepfer,Oscar Otte,0.5312,0,220,0,3
+2023-wimbledon-1139,2023-wimbledon,Mikael Ymer,Alex Molcan,0.5024,1,173,3,0
+2023-wimbledon-1140,2023-wimbledon,Yannick Hanfmann,Taylor Fritz,0.2826,0,279,2,3
+2023-wimbledon-1141,2023-wimbledon,Borna Coric,Guido Pella,0.8053,0,291,2,3
+2023-wimbledon-1142,2023-wimbledon,Benjamin Bonzi,Harold Mayot,0.6504,0,189,0,3
+2023-wimbledon-1143,2023-wimbledon,Corentin Moutet,Richard Gasquet,0.4516,1,214,3,0
+2023-wimbledon-1144,2023-wimbledon,Roman Safiullin,Roberto Bautista Agut,0.2807,1,354,3,2
+2023-wimbledon-1145,2023-wimbledon,Denis Shapovalov,Radu Albot,0.7119,1,229,3,1
+2023-wimbledon-1146,2023-wimbledon,Lloyd Harris,Gregoire Barrere,0.3497,0,316,1,3
+2023-wimbledon-1147,2023-wimbledon,Liam Broady,Constant Lestienne,0.4541,1,176,3,0
+2023-wimbledon-1148,2023-wimbledon,Laurent Lokoli,Casper Ruud,0.0932,0,228,1,3
+2023-wimbledon-1149,2023-wimbledon,Andrey Rublev,Max Purcell,0.8494,1,165,3,0
+2023-wimbledon-1150,2023-wimbledon,Luca Van Assche,Aslan Karatsev,0.4292,0,283,1,3
+2023-wimbledon-1151,2023-wimbledon,Sebastian Baez,Tomas Barrios Vera,0.6871,0,293,1,3
+2023-wimbledon-1152,2023-wimbledon,David Goffin,Fabian Marozsan,0.4778,1,182,3,1
+2023-wimbledon-1153,2023-wimbledon,Alexander Bublik,Mackenzie Mcdonald,0.4495,1,265,3,1
+2023-wimbledon-1154,2023-wimbledon,J J Wolf,Enzo Couacaud,0.6829,1,207,3,0
+2023-wimbledon-1155,2023-wimbledon,Maximilian Marterer,Borna Gojo,0.3811,1,280,3,1
+2023-wimbledon-1156,2023-wimbledon,Michael Mmoh,Felix Auger Aliassime,0.1848,1,297,3,1
+2023-wimbledon-1157,2023-wimbledon,Lorenzo Musetti,Juan Pablo Varillas,0.6673,1,172,3,0
+2023-wimbledon-1158,2023-wimbledon,John Isner,Jaume Munar,0.5482,0,246,1,3
+2023-wimbledon-1160,2023-wimbledon,Albert Ramos,Hubert Hurkacz,0.2682,0,160,0,3
+2023-wimbledon-1161,2023-wimbledon,Tomas Martin Etcheverry,Bernabe Zapata Miralles,0.6466,1,372,3,2
+2023-wimbledon-1162,2023-wimbledon,Emil Ruusuvuori,Stan Wawrinka,0.6188,0,215,0,3
+2023-wimbledon-1163,2023-wimbledon,Jordan Thompson,Brandon Nakashima,0.3902,1,278,3,2
+2023-wimbledon-1164,2023-wimbledon,Pedro Cachin,Novak Djokovic,0.0414,0,193,0,3
+2023-wimbledon-1201,2023-wimbledon,Carlos Alcaraz,Alexandre Muller,0.9387,1,229,3,0
+2023-wimbledon-1202,2023-wimbledon,Jason Kubler,Nicolas Jarry,0.3083,0,277,1,3
+2023-wimbledon-1203,2023-wimbledon,Alexander Zverev,Yosuke Watanuki,0.8111,1,215,3,1
+2023-wimbledon-1204,2023-wimbledon,Matteo Berrettini,Alex De Minaur,0.4918,1,187,3,0
+2023-wimbledon-1205,2023-wimbledon,Frances Tiafoe,Dominic Stricker,0.7358,1,214,3,0
+2023-wimbledon-1206,2023-wimbledon,Ilya Ivashka,Grigor Dimitrov,0.2693,0,197,0,3
+2023-wimbledon-1207,2023-wimbledon,Alejandro Davidovich Fokina,Botic Van De Zandschulp,0.4934,1,230,3,1
+2023-wimbledon-1208,2023-wimbledon,Roberto Carballes Baena,Holger Rune,0.2006,0,208,0,3
+2023-wimbledon-1209,2023-wimbledon,Daniil Medvedev,Adrian Mannarino,0.8838,1,200,3,0
+2023-wimbledon-1210,2023-wimbledon,Marcos Giron,Marton Fucsovics,0.4575,0,294,1,3
+2023-wimbledon-1211,2023-wimbledon,Francisco Cerundolo,Jiri Lehecka,0.6466,0,153,0,3
+2023-wimbledon-1212,2023-wimbledon,Milos Raonic,Tommy Paul,0.152,0,267,1,3
+2023-wimbledon-1213,2023-wimbledon,Cameron Norrie,Christopher Eubanks,0.7423,0,233,1,3
+2023-wimbledon-1214,2023-wimbledon,Christopher Oconnell,Jiri Vesely,0.6918,1,180,3,0
+2023-wimbledon-1215,2023-wimbledon,Ben Shelton,Laslo Djere,0.5439,0,284,1,3
+2023-wimbledon-1216,2023-wimbledon,Andy Murray,Stefanos Tsitsipas,0.2261,0,345,2,3
+2023-wimbledon-1217,2023-wimbledon,Jannik Sinner,Diego Schwartzman,0.8366,1,164,3,0
+2023-wimbledon-1218,2023-wimbledon,Aleksandar Vukic,Quentin Halys,0.4567,0,148,0,3
+2023-wimbledon-1219,2023-wimbledon,Daniel Elahi Galan,Oscar Otte,0.5368,1,242,3,1
+2023-wimbledon-1220,2023-wimbledon,Mikael Ymer,Taylor Fritz,0.189,1,268,3,2
+2023-wimbledon-1221,2023-wimbledon,Guido Pella,Harold Mayot,0.4657,1,255,3,1
+2023-wimbledon-1222,2023-wimbledon,Corentin Moutet,Roman Safiullin,0.4836,0,228,0,3
+2023-wimbledon-1223,2023-wimbledon,Denis Shapovalov,Gregoire Barrere,0.6054,1,197,3,0
+2023-wimbledon-1224,2023-wimbledon,Liam Broady,Casper Ruud,0.1025,1,286,3,2
+2023-wimbledon-1225,2023-wimbledon,Andrey Rublev,Aslan Karatsev,0.7946,1,262,3,1
+2023-wimbledon-1226,2023-wimbledon,Tomas Barrios Vera,David Goffin,0.4159,0,272,1,3
+2023-wimbledon-1227,2023-wimbledon,Alexander Bublik,J J Wolf,0.4572,1,164,3,0
+2023-wimbledon-1228,2023-wimbledon,Maximilian Marterer,Michael Mmoh,0.4197,1,215,3,0
+2023-wimbledon-1229,2023-wimbledon,Lorenzo Musetti,Jaume Munar,0.7416,1,198,3,0
+2023-wimbledon-1231,2023-wimbledon,Tomas Martin Etcheverry,Stan Wawrinka,0.6223,0,211,1,3
+2023-wimbledon-1232,2023-wimbledon,Jordan Thompson,Novak Djokovic,0.0438,0,199,0,3
+2023-wimbledon-1301,2023-wimbledon,Carlos Alcaraz,Nicolas Jarry,0.8442,1,300,3,1
+2023-wimbledon-1302,2023-wimbledon,Alexander Zverev,Matteo Berrettini,0.5962,0,201,0,3
+2023-wimbledon-1303,2023-wimbledon,Frances Tiafoe,Grigor Dimitrov,0.4891,0,134,0,3
+2023-wimbledon-1304,2023-wimbledon,Alejandro Davidovich Fokina,Holger Rune,0.2807,0,337,2,3
+2023-wimbledon-1305,2023-wimbledon,Daniil Medvedev,Marton Fucsovics,0.8886,1,246,3,1
+2023-wimbledon-1306,2023-wimbledon,Jiri Lehecka,Tommy Paul,0.3431,1,332,3,2
+2023-wimbledon-1307,2023-wimbledon,Christopher Eubanks,Christopher Oconnell,0.5215,1,232,3,0
+2023-wimbledon-1308,2023-wimbledon,Laslo Djere,Stefanos Tsitsipas,0.159,0,190,0,3
+2023-wimbledon-1309,2023-wimbledon,Jannik Sinner,Quentin Halys,0.8272,1,213,3,1
+2023-wimbledon-1310,2023-wimbledon,Daniel Elahi Galan,Mikael Ymer,0.4479,1,318,3,2
+2023-wimbledon-1311,2023-wimbledon,Guido Pella,Roman Safiullin,0.3383,0,170,0,3
+2023-wimbledon-1312,2023-wimbledon,Denis Shapovalov,Liam Broady,0.7553,1,275,3,1
+2023-wimbledon-1313,2023-wimbledon,Andrey Rublev,David Goffin,0.8386,1,290,3,1
+2023-wimbledon-1314,2023-wimbledon,Alexander Bublik,Maximilian Marterer,0.6824,1,185,3,0
+2023-wimbledon-1315,2023-wimbledon,Lorenzo Musetti,Hubert Hurkacz,0.4708,0,198,0,3
+2023-wimbledon-1316,2023-wimbledon,Stan Wawrinka,Novak Djokovic,0.0426,0,167,0,3
+2023-wimbledon-1401,2023-wimbledon,Carlos Alcaraz,Matteo Berrettini,0.825,1,225,3,1
+2023-wimbledon-1402,2023-wimbledon,Grigor Dimitrov,Holger Rune,0.4159,0,274,1,3
+2023-wimbledon-1404,2023-wimbledon,Christopher Eubanks,Stefanos Tsitsipas,0.169,1,286,3,2
+2023-wimbledon-1405,2023-wimbledon,Jannik Sinner,Daniel Elahi Galan,0.8823,1,215,3,0
+2023-wimbledon-1406,2023-wimbledon,Roman Safiullin,Denis Shapovalov,0.3463,1,195,3,1
+2023-wimbledon-1407,2023-wimbledon,Andrey Rublev,Alexander Bublik,0.8023,1,331,3,2
+2023-wimbledon-1408,2023-wimbledon,Hubert Hurkacz,Novak Djokovic,0.1288,0,271,1,3
+2023-wimbledon-1501,2023-wimbledon,Carlos Alcaraz,Holger Rune,0.7597,1,189,3,0
+2023-wimbledon-1502,2023-wimbledon,Daniil Medvedev,Christopher Eubanks,0.904,1,283,3,2
+2023-wimbledon-1503,2023-wimbledon,Jannik Sinner,Roman Safiullin,0.852,1,193,3,1
+2023-wimbledon-1504,2023-wimbledon,Andrey Rublev,Novak Djokovic,0.2096,0,217,1,3
+2023-wimbledon-1601,2023-wimbledon,Carlos Alcaraz,Daniil Medvedev,0.5531,1,159,3,0
+2023-wimbledon-1602,2023-wimbledon,Jannik Sinner,Novak Djokovic,0.237,0,202,0,3
+2023-wimbledon-1701,2023-wimbledon,Carlos Alcaraz,Novak Djokovic,0.3949,1,334,3,2
+2024-usopen-1101,2024-usopen,Jannik Sinner,Mackenzie Mcdonald,0.9397,1,192,3,1
+2024-usopen-1102,2024-usopen,Eliot Spizzirri,Alex Michelsen,0.2747,0,155,0,3
+2024-usopen-1103,2024-usopen,Mattia Bellucci,Stan Wawrinka,0.5168,1,191,3,0
+2024-usopen-1104,2024-usopen,Christopher Oconnell,Nicolas Jarry,0.2901,1,232,3,1
+2024-usopen-1105,2024-usopen,Arthur Fils,Learner Tien,0.7391,1,217,3,1
+2024-usopen-1106,2024-usopen,Jaume Munar,Gabriel Diallo,0.5756,0,268,1,3
+2024-usopen-1107,2024-usopen,Max Purcell,Aleksandar Vukic,0.4873,1,200,3,0
+2024-usopen-1108,2024-usopen,Lorenzo Sonego,Tommy Paul,0.2748,0,239,1,3
+2024-usopen-1109,2024-usopen,Stefanos Tsitsipas,Thanasi Kokkinakis,0.7799,0,275,1,3
+2024-usopen-1110,2024-usopen,Nuno Borges,Federico Coria,0.6197,1,158,3,0
+2024-usopen-1111,2024-usopen,Tristan Schoolkate,Taro Daniel,0.4954,1,315,3,2
+2024-usopen-1112,2024-usopen,Jakub Mensik,Felix Auger Aliassime,0.2776,1,164,3,0
+2024-usopen-1113,2024-usopen,Flavio Cobolli,James Duckworth,0.5906,1,237,3,1
+2024-usopen-1114,2024-usopen,Zizou Bergs,Pavel Kotov,0.5314,1,322,3,2
+2024-usopen-1116,2024-usopen,Dusan Lajovic,Daniil Medvedev,0.1351,0,232,1,3
+2024-usopen-1117,2024-usopen,Carlos Alcaraz,Li Tu,0.9542,1,211,3,1
+2024-usopen-1118,2024-usopen,Denis Shapovalov,Botic Van De Zandschulp,0.5455,0,192,0,3
+2024-usopen-1119,2024-usopen,Facundo Diaz Acosta,Hugo Gaston,0.5803,1,144,3,0
+2024-usopen-1121,2024-usopen,Alejandro Tabilo,David Goffin,0.6605,0,216,0,3
+2024-usopen-1122,2024-usopen,Borna Coric,Adrian Mannarino,0.4634,0,162,0,3
+2024-usopen-1123,2024-usopen,Fabio Fognini,Tomas Machac,0.3592,0,158,0,3
+2024-usopen-1124,2024-usopen,Corentin Moutet,Sebastian Korda,0.2946,0,173,0,3
+2024-usopen-1125,2024-usopen,Alex De Minaur,Marcos Giron,0.7763,1,277,3,1
+2024-usopen-1126,2024-usopen,Otto Virtanen,Quentin Halys,0.4565,1,246,3,1
+2024-usopen-1127,2024-usopen,Mariano Navone,Daniel Altmaier,0.6614,1,208,3,1
+2024-usopen-1128,2024-usopen,Daniel Evans,Karen Khachanov,0.2584,1,392,3,2
+2024-usopen-1129,2024-usopen,Matteo Arnaldi,Zachary Svajda,0.6357,1,159,3,0
+2024-usopen-1131,2024-usopen,Constant Lestienne,Jordan Thompson,0.2774,0,159,0,3
+2024-usopen-1132,2024-usopen,Timofey Skatov,Hubert Hurkacz,0.143,0,241,0,3
+2024-usopen-1134,2024-usopen,Gael Monfils,Diego Schwartzman,0.6968,1,236,3,1
+2024-usopen-1135,2024-usopen,Jan Choinski,Roberto Carballes Baena,0.3192,0,333,2,3
+2024-usopen-1136,2024-usopen,Juncheng Shang,Alexander Bublik,0.4374,1,295,3,2
+2024-usopen-1137,2024-usopen,Ugo Humbert,Thiago Monteiro,0.6798,1,173,3,0
+2024-usopen-1138,2024-usopen,Dominic Stricker,Francisco Comesana,0.4716,0,267,1,3
+2024-usopen-1139,2024-usopen,Albert Ramos,Matteo Berrettini,0.208,0,188,0,3
+2024-usopen-1140,2024-usopen,Camilo Ugo Carabelli,Taylor Fritz,0.137,0,155,0,3
+2024-usopen-1141,2024-usopen,Holger Rune,Brandon Nakashima,0.5517,0,157,0,3
+2024-usopen-1142,2024-usopen,Arthur Cazaux,Pablo Carreno Busta,0.4706,1,147,3,0
+2024-usopen-1144,2024-usopen,Reilly Opelka,Lorenzo Musetti,0.219,0,249,1,3
+2024-usopen-1145,2024-usopen,Francisco Cerundolo,Sebastian Ofner,0.6207,1,239,3,1
+2024-usopen-1146,2024-usopen,Giovanni Mpetshi Perricard,Tomas Martin Etcheverry,0.4445,0,159,0,3
+2024-usopen-1148,2024-usopen,Maximilian Marterer,Alexander Zverev,0.074,0,232,1,3
+2024-usopen-1149,2024-usopen,Andrey Rublev,Thiago Seyboth Wild,0.8517,1,191,3,0
+2024-usopen-1150,2024-usopen,Christopher Eubanks,Arthur Rinderknech,0.3909,0,319,2,3
+2024-usopen-1151,2024-usopen,Hugo Grenier,Mitchell Krueger,0.4427,0,277,1,3
+2024-usopen-1153,2024-usopen,Sebastian Baez,Luciano Darderi,0.5392,1,287,3,1
+2024-usopen-1154,2024-usopen,Sumit Nagal,Tallon Griekspoor,0.4087,0,176,0,3
+2024-usopen-1155,2024-usopen,Rinky Hijikata,Alejandro Davidovich Fokina,0.3906,1,278,3,1
+2024-usopen-1157,2024-usopen,Ben Shelton,Dominic Thiem,0.7278,1,154,3,0
+2024-usopen-1158,2024-usopen,Luca Nardi,Roberto Bautista Agut,0.3224,0,260,0,3
+2024-usopen-1159,2024-usopen,Alexander Shevchenko,Dominik Koepfer,0.4459,1,260,3,1
+2024-usopen-1160,2024-usopen,Aleksandar Kovacevic,Frances Tiafoe,0.3191,0,266,1,3
+2024-usopen-1161,2024-usopen,Alexei Popyrin,Soon Woo Kwon,0.7399,1,169,3,0
+2024-usopen-1162,2024-usopen,Pedro Martinez,Maks Kasnikowski,0.621,1,318,3,2
+2024-usopen-1163,2024-usopen,Laslo Djere,Jan Lennard Struff,0.3203,1,338,3,2
+2024-usopen-1164,2024-usopen,Radu Albot,Novak Djokovic,0.0326,0,176,0,3
+2024-usopen-1201,2024-usopen,Jannik Sinner,Alex Michelsen,0.926,1,138,3,0
+2024-usopen-1202,2024-usopen,Mattia Bellucci,Christopher Oconnell,0.557,0,243,1,3
+2024-usopen-1203,2024-usopen,Arthur Fils,Gabriel Diallo,0.6598,0,265,1,3
+2024-usopen-1205,2024-usopen,Thanasi Kokkinakis,Nuno Borges,0.4397,0,214,0,3
+2024-usopen-1206,2024-usopen,Tristan Schoolkate,Jakub Mensik,0.3617,0,354,2,3
+2024-usopen-1207,2024-usopen,Flavio Cobolli,Zizou Bergs,0.536,1,268,3,1
+2024-usopen-1208,2024-usopen,Fabian Marozsan,Daniil Medvedev,0.1664,0,194,0,3
+2024-usopen-1209,2024-usopen,Carlos Alcaraz,Botic Van De Zandschulp,0.914,0,165,0,3
+2024-usopen-1210,2024-usopen,Facundo Diaz Acosta,Jack Draper,0.3216,0,163,0,3
+2024-usopen-1211,2024-usopen,David Goffin,Adrian Mannarino,0.4723,1,291,3,1
+2024-usopen-1212,2024-usopen,Tomas Machac,Sebastian Korda,0.3824,1,183,3,0
+2024-usopen-1213,2024-usopen,Alex De Minaur,Otto Virtanen,0.8487,1,202,3,0
+2024-usopen-1214,2024-usopen,Mariano Navone,Daniel Evans,0.6379,0,190,0,3
+2024-usopen-1215,2024-usopen,Matteo Arnaldi,Roman Safiullin,0.481,1,169,3,0
+2024-usopen-1216,2024-usopen,Jordan Thompson,Hubert Hurkacz,0.3001,1,196,3,0
+2024-usopen-1217,2024-usopen,Casper Ruud,Gael Monfils,0.7237,1,227,3,1
+2024-usopen-1218,2024-usopen,Roberto Carballes Baena,Juncheng Shang,0.5049,0,203,0,3
+2024-usopen-1219,2024-usopen,Ugo Humbert,Francisco Comesana,0.7382,0,238,1,3
+2024-usopen-1220,2024-usopen,Matteo Berrettini,Taylor Fritz,0.3762,0,162,0,3
+2024-usopen-1221,2024-usopen,Brandon Nakashima,Arthur Cazaux,0.6876,1,161,3,0
+2024-usopen-1222,2024-usopen,Miomir Kecmanovic,Lorenzo Musetti,0.3886,0,310,2,3
+2024-usopen-1223,2024-usopen,Francisco Cerundolo,Tomas Martin Etcheverry,0.5087,0,292,2,3
+2024-usopen-1224,2024-usopen,Alexandre Muller,Alexander Zverev,0.112,0,200,0,3
+2024-usopen-1225,2024-usopen,Andrey Rublev,Arthur Rinderknech,0.803,1,310,3,2
+2024-usopen-1226,2024-usopen,Mitchell Krueger,Jiri Lehecka,0.3126,0,333,2,3
+2024-usopen-1228,2024-usopen,Rinky Hijikata,Grigor Dimitrov,0.1525,0,168,0,3
+2024-usopen-1229,2024-usopen,Ben Shelton,Roberto Bautista Agut,0.5837,1,171,3,0
+2024-usopen-1231,2024-usopen,Alexei Popyrin,Pedro Martinez,0.5923,1,144,3,0
+2024-usopen-1301,2024-usopen,Jannik Sinner,Christopher Oconnell,0.9558,1,149,3,0
+2024-usopen-1302,2024-usopen,Gabriel Diallo,Tommy Paul,0.1933,0,286,1,3
+2024-usopen-1303,2024-usopen,Nuno Borges,Jakub Mensik,0.5591,1,334,3,2
+2024-usopen-1304,2024-usopen,Flavio Cobolli,Daniil Medvedev,0.182,0,181,0,3
+2024-usopen-1305,2024-usopen,Botic Van De Zandschulp,Jack Draper,0.296,0,176,0,3
+2024-usopen-1306,2024-usopen,David Goffin,Tomas Machac,0.3904,0,136,0,3
+2024-usopen-1307,2024-usopen,Alex De Minaur,Daniel Evans,0.8481,1,212,3,1
+2024-usopen-1308,2024-usopen,Matteo Arnaldi,Jordan Thompson,0.4686,0,192,0,3
+2024-usopen-1309,2024-usopen,Casper Ruud,Juncheng Shang,0.797,1,304,3,2
+2024-usopen-1310,2024-usopen,Francisco Comesana,Taylor Fritz,0.1519,0,167,0,3
+2024-usopen-1311,2024-usopen,Brandon Nakashima,Lorenzo Musetti,0.4486,1,245,3,1
+2024-usopen-1312,2024-usopen,Tomas Martin Etcheverry,Alexander Zverev,0.203,0,258,1,3
+2024-usopen-1313,2024-usopen,Andrey Rublev,Jiri Lehecka,0.7474,1,196,3,0
+2024-usopen-1314,2024-usopen,Tallon Griekspoor,Grigor Dimitrov,0.2345,0,140,0,3
+2024-usopen-1315,2024-usopen,Ben Shelton,Frances Tiafoe,0.5309,0,331,2,3
+2024-usopen-1316,2024-usopen,Alexei Popyrin,Novak Djokovic,0.085,1,257,3,1
+2024-usopen-1401,2024-usopen,Jannik Sinner,Tommy Paul,0.7923,1,209,3,0
+2024-usopen-1402,2024-usopen,Nuno Borges,Daniil Medvedev,0.1862,0,163,0,3
+2024-usopen-1403,2024-usopen,Jack Draper,Tomas Machac,0.6181,1,152,3,0
+2024-usopen-1404,2024-usopen,Alex De Minaur,Jordan Thompson,0.7361,1,218,3,1
+2024-usopen-1405,2024-usopen,Casper Ruud,Taylor Fritz,0.4689,0,217,1,3
+2024-usopen-1406,2024-usopen,Brandon Nakashima,Alexander Zverev,0.2156,0,194,1,3
+2024-usopen-1407,2024-usopen,Andrey Rublev,Grigor Dimitrov,0.505,0,304,2,3
+2024-usopen-1408,2024-usopen,Frances Tiafoe,Alexei Popyrin,0.54,1,237,3,1
+2024-usopen-1501,2024-usopen,Jannik Sinner,Daniil Medvedev,0.6869,1,206,3,1
+2024-usopen-1502,2024-usopen,Jack Draper,Alex De Minaur,0.3771,1,181,3,0
+2024-usopen-1503,2024-usopen,Taylor Fritz,Alexander Zverev,0.4112,1,273,3,1
+2024-usopen-1601,2024-usopen,Jannik Sinner,Jack Draper,0.8324,1,227,3,0
+2024-usopen-1602,2024-usopen,Taylor Fritz,Frances Tiafoe,0.7086,1,262,3,2
+2024-usopen-1701,2024-usopen,Jannik Sinner,Taylor Fritz,0.7315,1,175,3,0
